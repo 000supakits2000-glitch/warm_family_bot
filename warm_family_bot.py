@@ -1,7 +1,7 @@
 import json
 import os
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from google import genai
 from google.genai import types
 
@@ -99,7 +99,7 @@ def generate_daily_episode(history):
 
 
 def format_and_save_txt(data):
-  today = datetime.now().strftime("%Y-%m-%d")
+  today = datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%d")
   lines = [
       f"=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ {today} ===",
       f"ชื่อตอน: {data['episode_title']}\n",
@@ -160,7 +160,7 @@ if __name__ == "__main__":
       for c in episode_data["characters"]
   ])
   history.append({
-      "date": datetime.now().strftime("%Y-%m-%d"),
+      "date": datetime.now(timezone(timedelta(hours=7))).strftime("%Y-%m-%d"),
       "title": episode_data["episode_title"],
       "characters_summary": chars_summary,
   })

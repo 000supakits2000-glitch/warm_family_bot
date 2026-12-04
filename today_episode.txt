@@ -1,52 +1,53 @@
 === ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-04 ===
-ชื่อตอน: กลิ่นหอมของเวลา
+ชื่อตอน: เส้นด้ายที่ไม่เคยขาด
 
 --------------------------------------------------
 1. การออกแบบตัวละคร (Character Design - สำหรับคุมหน้าและชุดให้คงเดิม)
 --------------------------------------------------
-ตัวละครที่ 1: พ่อภักดี (พ่อวัย 52 ปี ช่างทำชาดอกไม้และสมุนไพรไทยโบราณผู้ใจเย็นและละเมียดละไม)
-- บุคลิก: ใจเย็น สุขุม อ่อนโยน มีเมตตา มองโลกด้วยความเข้าใจธรรมชาติ
-- ลักษณะ/สีผม/ชุด: ชายไทยวัย 52 ปี รูปร่างสันทัด ผิวสองสี มีริ้วรอยยิ้มอบอุ่นรอบดวงตา ผมสั้นตัดเรียบร้อยสีดำแซมเทาเงินบริเวณขมับ สวมเสื้อเชิ้ตแขนสั้นผ้าลินินสีเขียวมิ้นต์หม่น (muted sage-mint green camp collar shirt) ปลดกระดุมคอ สวมทับเสื้อยืดสีขาว กางเกงผ้าฝ้ายขายาวสีน้ำตาลเข้ม
-- Character Prompt (EN): 52-year-old Thai male herbalist father, warm gentle face, subtle wrinkles around kind eyes, short side-parted black hair with silver grey at temples. Wearing a muted sage-mint green linen camp-collar short-sleeve shirt over a plain white t-shirt, dark brown cotton trousers. Calm and peaceful atmosphere, cinematic portrait, soft warm natural lighting, high detail, master character sheet, vertical 9:16 aspect ratio
+ตัวละครที่ 1: แม่วรรณ (แม่วัย 50 ปี ช่างทอผ้าฝ้ายพื้นเมืองด้วยมือผู้สงบและเปี่ยมด้วยปัญญาชีวิต)
+- บุคลิก: อ่อนโยน สุขุม ใจเย็น มองโลกอย่างเข้าใจ และมีความอดทนสูง
+- ลักษณะ/สีผม/ชุด: หญิงไทยวัย 50 ปี รูปร่างสมส่วน ผิวสีน้ำผึ้ง มีรอยยิ้มอบอุ่นและริ้วรอยแห่งความเมตตารอบดวงตา ผมสั้นประบ่าสีดำแซมเทาดอกเลารวบครึ่งศีรษะปักปิ่นไม้เรียบง่าย สวมเสื้อเชิ้ตคอจีนแขนสั้นผ้าฝ้ายสีน้ำเงินครามเข้ม สวมทับด้วยผ้ากันเปื้อนผ้าฝ้ายสีส้มแซลมอนหม่น นุ่งกางเกงผ้าลินินขายาวสีเทาชาร์โคล
+- Character Prompt (EN): A 50-year-old Thai mother with warm honey skin, gentle eyes with subtle smile lines, short salt-and-pepper shoulder-length hair tied back half-up with a simple wooden hairpin. She wears a dark indigo navy short-sleeve mandarin collar cotton shirt, a muted salmon-coral cotton apron, and charcoal grey linen trousers. Warm comforting posture, studio cinematic lighting, consistent character design sheet, vertical 9:16 aspect ratio
 
-ตัวละครที่ 2: ลูกแก้ว (ลูกสาววัย 22 ปี คอนเทนต์ครีเอเตอร์รุ่นใหม่ที่กำลังสับสนและกดดันจากการเปรียบเทียบตัวเองในโลกออนไลน์)
-- บุคลิก: วิตกกังวล สับสน แต่อ่อนไหวและรักครอบครัว
-- ลักษณะ/สีผม/ชุด: หญิงสาวไทยวัย 22 ปี รูปร่างโปร่งบาง ผิวขาวเหลือง แววตาสับสนและเหนื่อยล้า ผมยาวประบ่าดัดลอนเบาๆ สีน้ำตาลเทาแอชหม่น (muted ash grey-brown) มีหน้าม้าซีทรู สวมเสื้อสเวตเตอร์ไหมพรมคอกลมทรงหลวมสีม่วงลาเวนเดอร์หม่น (dusty lilac-lavender knit sweater) กางเกงยีนส์เอวสูงสีฟ้าซีด
-- Character Prompt (EN): 22-year-old Thai female student daughter, slim build, fair skin, tired anxious dark eyes, shoulder-length wavy muted ash grey-brown hair with see-through bangs. Wearing an oversized dusty lilac-lavender knit sweater over a cream inner top, light wash blue denim jeans. Expressing stress and exhaustion, soft ambient studio light, character sheet, vertical 9:16 aspect ratio
+ตัวละครที่ 2: เพชร (ลูกชายวัย 26 ปี อดีตเชฟหนุ่มที่เพิ่งล้มเหลวจากการเปิดร้านอาหารและหมดความมั่นใจในตัวเอง)
+- บุคลิก: มุ่งมั่น ทุ่มเท แต่สับสน วิตกกังวล และกดดันตัวเองเมื่อเจอความล้มเหลว
+- ลักษณะ/สีผม/ชุด: ชายหนุ่มไทยวัย 26 ปี รูปร่างสูงโปร่ง ผิวขาวเหลือง ใบหน้าอิดโรยและแววตาสับสนเศร้าหมอง ผมสั้นตัดทรงเท็กซ์เจอร์ครอปสีน้ำตาลเชสต์นัท สวมเสื้อเชิ้ตแขนยาวผ้าลินินสีน้ำตาลโอลิฟพับแขนถึงข้อศอก ปลดกระดุมสวมทับเสื้อกล้ามสีขาวด้านใน กางเกงขายาวผ้าชิโนสีเบจเข้ม
+- Character Prompt (EN): A 26-year-old Thai young man, tall and lean with pale yellow skin, weary face and sad melancholic eyes, short dark chestnut brown textured crop hairstyle. He wears an open olive-brown long-sleeve linen shirt over a plain white inner tank top, rolled sleeves to elbows, and dark beige chino trousers. Emotional defeated look, studio lighting, consistent character design sheet, vertical 9:16 aspect ratio
 
 --------------------------------------------------
 2. บทละครและคำสั่งสร้างภาพ/วิดีโอ (5 ฉาก ขนาด 9:16)
 --------------------------------------------------
 [ฉากที่ 1: เปิดเรื่อง/ปูบรรยากาศ]
-- มุมกล้อง/แอ็กชัน: มุมกล้องปานกลาง (Medium Shot) เผยบรรยากาศเรือนไม้เบิกบานด้วยกาน้ำชาดินเผาและถาดดอกไม้แห้งหลากสี ลูกแก้ว (หญิงสาวไทยวัย 22 ปี ผมประบ่าสีน้ำตาลเทาแอชหม่น สวมสเวตเตอร์สีม่วงลาเวนเดอร์หม่น) นั่งหน้าหมองไถหน้าจอสมาร์ตโฟนด้วยความกังวล ในขณะที่ พ่อภักดี (ชายไทยวัย 52 ปี ผมแซมเทาขมับ สวมเสื้อลินินสีเขียวมิ้นต์หม่น) กำลังค่อยๆ บรรจงรินน้ำร้อนลงในกาน้ำชาแก้วใสอย่างสงบ
-- บทพูด/เสียงพากย์: ลูกแก้ว: (ถอนหายใจยาว สายตาจ้องจอ) "ทำไมคนอื่นเขาไปไกลกันหมดแล้วนะพ่อ... หนูพยายามแทบตาย ยอดวิวก็ตก คนก็ติ... รู้สึกเหมือนตัวเองวิ่งตามใครไม่ทันเลยสักคน"
-- Image/Video Prompt (EN): Medium shot inside a warm sunlight-filled wooden tea house studio. Lookkaew, a 22-year-old Thai female daughter with shoulder-length wavy muted ash grey-brown hair with see-through bangs, wearing an oversized dusty lilac-lavender knit sweater and light blue jeans, sitting glumly while staring at her smartphone screen. Next to her, Phakdee, a 52-year-old Thai male herbalist father with short side-parted black hair with silver grey at temples, wearing a muted sage-mint green linen camp-collar shirt over a white t-shirt and dark brown cotton trousers, calmly pouring hot water into a glass teapot with rising steam. Warm golden sunlight, cinematic aesthetic, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) บรรยากาศชานเรือนไม้ไทยอบอุ่นยามยามเย็น แสงแดดสีทองส่องผ่านระแนงไม้ เพชรนั่งก้มหน้าอยู่บนม้านั่งไม้ สีหน้าเศร้าหมอง มือสองข้างกอดสมุดจดสูตรอาหารยับยู่ยี่ ถัดไปเล็กน้อย แม่วรรณกำลังนั่งทอผ้าฝ้ายบนโฮกทอผ้าไม้โบราณอย่างประณีตและใจเย็น เสียงกะตุกทอผ้าดังเป็นจังหวะสม่ำเสมอสร้างความสงบ
+- บทพูด/เสียงพากย์: เพชร (พึมพำเสียงแผ่ว): "ทุกอย่างพังหมดแล้วครับแม่... ร้านที่เพชรตั้งใจทำมันล้มเหลวไม่เป็นท่าเลย..."
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. In a warm traditional wooden Thai terrace during golden hour. A 26-year-old Thai young man, tall with pale yellow skin, short dark chestnut brown textured crop hair, wearing an open olive-brown long-sleeve linen shirt over a white inner tank top and dark beige chino trousers, sits melancholily on a wooden bench holding a crumpled recipe notebook. Nearby, his 50-year-old Thai mother, with short salt-and-pepper hair tied with a wooden hairpin, wearing a dark indigo navy mandarin collar shirt, muted salmon-coral apron, and charcoal grey linen trousers, operates a traditional wooden handloom. Warm golden sunlight, cinematic realism, vertical 9:16 aspect ratio
 
 [ฉากที่ 2: ปมเล็กๆ หรือความรู้สึกในใจ]
-- มุมกล้อง/แอ็กชัน: มุมกล้องใกล้ (Close-up) จับภาพใบหน้าของลูกแก้วที่ก้มลงซบหน้ากับฝ่ามือบนโต๊ะไม้ สมาร์ตโฟนถูกวางคว่ำลง แววตาเต็มไปด้วยความสับสนและความเหนื่อยล้า พ่อภักดีมองลูกสาวด้วยสายตาห่วงใยและอบอุ่น
-- บทพูด/เสียงพากย์: ลูกแก้ว: (เสียงสั่นเครือ) "บางทีหนูก็คิดนะ... หรือว่าหนูมันไม่มีค่าพอที่จะให้ใครมาสนใจจริงๆ"
-- Image/Video Prompt (EN): Close-up shot. Lookkaew, a 22-year-old Thai female daughter with shoulder-length wavy muted ash grey-brown hair with see-through bangs, wearing a dusty lilac-lavender knit sweater, leaning her chin on her hands with teardrops in her anxious eyes, smartphone lying face down on the dark wooden table. Beside her, Phakdee, a 52-year-old Thai male herbalist father with silver-templed black hair, wearing a muted sage-mint green linen shirt, looking at her with deep compassion and understanding. Warm interior soft lighting, cinematic atmosphere, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-Up แนวตั้ง (9:16) จับภาพใบหน้าของเพชรที่มีรอยยิ้มขื่นๆ และน้ำตาเอ่อคลอดวงตา เขามองดูมือตัวเองที่เคยรังสรรค์จานอาหารด้วยความภาคภูมิใจแต่บัดนี้กลับสั่นเทา แม่วรรณชะงักมือจากการทอผ้า หันมามองลูกชายด้วยสายตากรุณาและเห็นอกเห็นใจอย่างลึกซึ้ง
+- บทพูด/เสียงพากย์: เพชร: "เพชรรู้สึกเหมือนตัวเองเป็นคนล้มเหลว... ลงทุนไปตั้งเยอะ แต่กลับรักษาอะไรไว้ไม่ได้เลย สักอย่างเดียว..."
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot. A 26-year-old Thai young man with short dark chestnut brown textured crop hair, pale yellow skin, wearing an open olive-brown long-sleeve linen shirt over a white tank top. His eyes are teary with sadness and frustration, looking down at his trembling hands. Background shows soft out-of-focus wooden Thai house interior with warm ambient light, emotional dramatic tone, cinematic ultra-detailed, vertical 9:16 aspect ratio
 
 [ฉากที่ 3: จุดเปลี่ยน/การกระทำหรือคำพูดที่แสดงความห่วงใย]
-- มุมกล้อง/แอ็กชัน: มุมกล้องปานกลาง (Medium Shot) พ่อภักดียื่นถ้วยแก้วชาใสที่บรรจุน้ำชาสีเหลืองทองมีกลีบดอกมะลิลอยอยู่ ส่งให้ลูกแก้วอย่างแผ่วเบา แล้วหยิบถาดไม้ที่ตากกลีบดอกไม้แห้งมาวางตรงหน้าเธอ
-- บทพูด/เสียงพากย์: พ่อภักดี: (ยิ้มอบอุ่น รินชาให้) "ลองจิบชานี้ดูก่อนลูก... ชาดอกไม้พวกนี้ พ่อไม่ได้เร่งไฟ ไม่ได้ใช้สารเคมีบีบให้มันหอม แต่พ่อปล่อยให้มันแห้งและคลายกลิ่นหอมออกมาตามเวลาของมันเอง"
-- Image/Video Prompt (EN): Medium shot. Phakdee, a 52-year-old Thai male herbalist father with short side-parted black hair with silver grey at temples, wearing a muted sage-mint green linen camp-collar shirt and dark brown trousers, gently handing a small glass cup of clear amber herbal tea with floating jasmine petals to Lookkaew. Lookkaew, a 22-year-old Thai female daughter with shoulder-length wavy muted ash grey-brown hair, wearing an oversized dusty lilac-lavender knit sweater, reaches out to take the tea cup. A wooden tray of dried colorful flower petals sits between them. Warm soft lighting, high detail, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Close-Up แนวตั้ง (9:16) ขณะที่แม่วรรณกำลังทอผ้า เส้นด้ายฝ้ายเส้นหนึ่งเกิดตึงเกินไปจนขาดฉับ แม่วรรณไม่ได้ตกใจหรือทอดถอนใจ เธอใช้สองมือค่อยๆ หยิบปลายด้ายสองฝั่งมาผูกเป็นปมเล็กๆ อย่างประณีต ก่อนจะรินถ้วยชาสมุนไพรอุ่นๆ ยื่นส่งให้เพชรด้วยรอยยิ้มอ่อนโยน
+- บทพูด/เสียงพากย์: แม่วรรณ: "ด้ายบนโฮกทอนี้... ก็ขาดอยู่ทุกวันแหละลูก แต่แม่ไม่เคยทิ้งผืนผ้านี้เลยนะ... แค่ผูกปมใหม่ แล้วทอต่อไปถัดจากปมนั้น"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium close-up shot. A 50-year-old Thai mother with short salt-and-pepper hair with a wooden hairpin, wearing a dark indigo navy mandarin collar shirt, muted salmon-coral apron, and charcoal grey linen trousers. She gently ties a tiny tight knot on a broken cotton thread at her wooden handloom with patient hands, then offers a steaming warm ceramic tea cup to her son. Warm cozy golden lighting, emotional healing atmosphere, cinematic realism, vertical 9:16 aspect ratio
 
 [ฉากที่ 4: จุดพีคฮีลใจ/คลี่คลายอารมณ์]
-- มุมกล้อง/แอ็กชัน: มุมกล้องใกล้มาก (Extreme Close-up) สลับกับมุมกล้องปานกลาง ลูกแก้วยกถ้วยชาขึ้นจิบ ความอบอุ่นและกลิ่นหอมละมุนทำให้คิ้วที่ขมวดค่อยๆ คลายออก แววตาเริ่มมีประกายความสุข พ่อภักดีเอื้อมมือไปตบหลังมือลูกสาวเบาๆ ด้วยความเอ็นดู
-- บทพูด/เสียงพากย์: ลูกแก้ว: (หลับตาสูดกลิ่นหอม รอยยิ้มบางๆ ปรากฏขึ้น) "หอมแล้วก็อุ่นใจมากเลยค่ะพ่อ..."
-- Image/Video Prompt (EN): Close-up shot. Lookkaew, a 22-year-old Thai female daughter with shoulder-length wavy muted ash grey-brown hair, wearing a dusty lilac-lavender knit sweater, holding the clear glass tea cup with both hands close to her lips, closing her eyes gracefully as warm steam rises, a gentle relaxing smile appearing on her face. Phakdee, a 52-year-old Thai male herbalist father wearing a sage-mint green linen shirt, placing his warm hand gently over hers in comfort. Cozy heartwarming lighting, shallow depth of field, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) แม่วรรณดึงมือของเพชรให้มากระทบสัมผัสผืนผ้าฝ้ายที่ทอสำเร็จแล้ว ให้ลูกชายลูบผ่านปมด้ายเล็กๆ ที่ถูกผูกไว้อย่างกลมกลืน แม่วางมือบนไหล่เพชรเบาๆ เพชรมองผืนผ้าด้วยความทึ่ง แววตาสับสนเริ่มเปลี่ยนเป็นความเข้าใจและความผ่อนคลาย น้ำตาแห่งความปลดล็อกไหลผ่านแก้มพร้อมรอยยิ้มบางๆ
+- บทพูด/เสียงพากย์: แม่วรรณ: "ผ้าผืนนี้สวยได้ ไม่ใช่เพราะด้ายไม่เคยขาด... แต่เพราะมันมีปมด้ายที่ถูกผูกเข้าด้วยกันต่างหาก ชีวิตเราก็เหมือนกันนะเพชร ล้มได้ แผลมีได้ แต่ไม่ได้แปลว่าทอต่อไม่ได้"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. The 50-year-old Thai mother wearing a dark indigo navy shirt, muted salmon-coral apron, and charcoal grey linen trousers gently places her son's hand on the wooden loom shutter. The 26-year-old Thai son with short dark chestnut brown hair, wearing an open olive-brown linen shirt over a white tank top, touches the woven cloth with a visible tiny thread knot. Mother warmly puts her hand on his shoulder. Son has a tear running down his smiling cheek with feeling of relief. Warm soft lighting, touching family moment, cinematic, vertical 9:16 aspect ratio
 
 [ฉากที่ 5: บทสรุปอบอุ่น พร้อมสอดแทรกข้อคิดสอนใจในบทพูดอย่างเป็นธรรมชาติ]
-- มุมกล้อง/แอ็กชัน: มุมกล้องกว้าง (Wide Shot) ทั้งคู่นั่งยิ้มให้กันตรงชานเรือนไม้ มองออกไปข้างนอกที่มีแสงแดดอบอุ่นยามเย็นส่องกระทบสวนดอกไม้ ลูกแก้ววางโทรศัพท์ลงข้างตัวโดยไม่สนใจมันอีกต่อไป ท่าทางผ่อนคลายและมีความสุข
-- บทพูด/เสียงพากย์: พ่อภักดี: "ชีวิตคนเราก็เหมือนชาดอกไม้นะแก้ว... ไม่ต้องรีบเบ่งบานแข่งกับใคร แค่บานในเวลาของเรา แล้วส่งกลิ่นหอมในแบบของเรา... เท่านั้นก็งดงามที่สุดแล้วลูก"
-ลูกแก้ว: (ยิ้มกว้าง แววตามีความสุข) "ขอบคุณนะคะพ่อ... หนูจะบานในเวลาของหนูค่ะ"
-- Image/Video Prompt (EN): Wide shot. Phakdee, a 52-year-old Thai male herbalist father wearing a muted sage-mint green linen shirt and brown trousers, and Lookkaew, a 22-year-old Thai female daughter with shoulder-length wavy muted ash grey-brown hair wearing a dusty lilac-lavender knit sweater and denim jeans, sitting side by side on a cozy wooden porch overlooking a blooming flower garden. They are laughing warmly together, holding tea cups, with golden hour sunbeams streaming through green leaves. Emotional feel-good atmosphere, cinematic masterpiece, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) เพชรนั่งลงข้างๆ หกทอผ้า ช่วยแม่หมุนอักเก็บเส้นด้ายฝ้ายด้วยสีหน้าที่สดใส มีรอยยิ้มผ่อนคลาย แสงแดดอุ่นๆ ยามเย็นโอบล้อมสองแม่ลูก บรรยากาศเต็มไปด้วยความอบอุ่น ความหวัง และความพร้อมที่จะเริ่มต้นใหม่อีกครั้ง
+- บทพูด/เสียงพากย์: เพชร (ยิ้มอบอุ่น): "ขอบคุณครับแม่... เพชรเข้าใจแล้ว ความผิดพลาดในวันนี้ คงเป็นแค่ปมด้ายปมหนึ่ง ที่ทำให้ชีวิตเพชรมีบทเรียนและงดงามขึ้นกว่าเดิม"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. In the warm cozy wooden Thai balcony during soft dusk. A 26-year-old Thai son with short dark chestnut brown hair, wearing an open olive-brown linen shirt over a white tank top and dark beige chinos, is happily assisting his 50-year-old Thai mother (wearing dark indigo navy shirt, salmon-coral apron) by winding cotton thread spools. Both smile warmly at each other with peaceful faces. Heartwarming atmosphere, warm glowing light, cinematic realism, vertical 9:16 aspect ratio
 
 --------------------------------------------------
 3. ข้อคิดสอนใจ & แคปชัน
 --------------------------------------------------
-ข้อคิดสอนใจ: ไม่ต้องรีบเบ่งบานแข่งกับใคร ชีวิตมีจังหวะเวลาเป็นของตัวเอง แค่เติบโตและส่งกลิ่นหอมในแบบของเราก็พอ
+ข้อคิดสอนใจ: ชีวิตก็เหมือนผืนผ้าทอ แม้ด้ายจะขาดไปบ้าง แต่งานทอก็ไม่ต้องเริ่มต้นใหม่ เพียงแค่ผูกปมเรียนรู้ แล้วก้าวเดินต่อด้วยความอดทน
 
 แคปชัน:
-ดอกไม้แต่ละชนิดมีเวลาบานที่ไม่เหมือนกัน ชีวิตเราก็เช่นกัน ไม่ต้องวิ่งตามจังหวะของใคร แค่ทำหน้าที่ของเราให้ดีที่สุดในเวลาของเรา 🌸☕️💛 #ครอบครัวอบอุ่น #กลิ่นหอมของเวลา #ซีรีส์ฮีลใจ #ข้อคิดเตือนใจ #ฟังเพื่อฮีลใจ #พลังบวก #ชีวิตมีจังหวะของมัน
+ความผิดพลาดไม่ได้แปลว่าชีวิตพังทลาย แค่ผูกปมเรียนรู้ แล้วทอชีวิตต่อด้วยหัวใจที่เข้มแข็งกว่าเดิม 🧶❤️
+
+#ครอบครัวอบอุ่น #เส้นด้ายที่ไม่เคยขาด #ซีรีส์ฮีลใจ #ข้อคิดดีๆ #กำลังใจชีวิต #หนังสั้นแนวตั้ง

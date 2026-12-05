@@ -1,53 +1,53 @@
-=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-04 ===
-ชื่อตอน: เส้นด้ายที่ไม่เคยขาด
+=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-05 ===
+ชื่อตอน: เรือไม้ในคลื่นลม
 
 --------------------------------------------------
 1. การออกแบบตัวละคร (Character Design - สำหรับคุมหน้าและชุดให้คงเดิม)
 --------------------------------------------------
-ตัวละครที่ 1: แม่วรรณ (แม่วัย 50 ปี ช่างทอผ้าฝ้ายพื้นเมืองด้วยมือผู้สงบและเปี่ยมด้วยปัญญาชีวิต)
-- บุคลิก: อ่อนโยน สุขุม ใจเย็น มองโลกอย่างเข้าใจ และมีความอดทนสูง
-- ลักษณะ/สีผม/ชุด: หญิงไทยวัย 50 ปี รูปร่างสมส่วน ผิวสีน้ำผึ้ง มีรอยยิ้มอบอุ่นและริ้วรอยแห่งความเมตตารอบดวงตา ผมสั้นประบ่าสีดำแซมเทาดอกเลารวบครึ่งศีรษะปักปิ่นไม้เรียบง่าย สวมเสื้อเชิ้ตคอจีนแขนสั้นผ้าฝ้ายสีน้ำเงินครามเข้ม สวมทับด้วยผ้ากันเปื้อนผ้าฝ้ายสีส้มแซลมอนหม่น นุ่งกางเกงผ้าลินินขายาวสีเทาชาร์โคล
-- Character Prompt (EN): A 50-year-old Thai mother with warm honey skin, gentle eyes with subtle smile lines, short salt-and-pepper shoulder-length hair tied back half-up with a simple wooden hairpin. She wears a dark indigo navy short-sleeve mandarin collar cotton shirt, a muted salmon-coral cotton apron, and charcoal grey linen trousers. Warm comforting posture, studio cinematic lighting, consistent character design sheet, vertical 9:16 aspect ratio
+ตัวละครที่ 1: ลุงสนอง (ลุงวัย 62 ปี ช่างประดิษฐ์และบูรณะเรือไม้จำลองผู้ใจเย็นและสุขุม)
+- บุคลิก: ใจเย็น สงบ อบอุ่น แววตาเปี่ยมด้วยความเข้าใจและปัญญาชีวิต
+- ลักษณะ/สีผม/ชุด: ชายไทยวัย 62 ปี รูปร่างสันทัดแข็งแรง ผิวสีน้ำผึ้งกร้านแดดเล็กน้อย มีรอยยิ้มอบอุ่นรอบดวงตา ผมสั้นตัดเกรียนสีเทาเงินแซมดำ สวมเสื้อเชิ้ตแขนสั้นผ้าลินินสีเขียวขี้ม้าหม่น (muted olive-grey linen shirt) ปลดกระดุมคอ สวมทับด้วยผ้ากันเปื้อนผ้าแคนวาสสีน้ำตาลเข้ม (dark brown canvas apron) นุ่งกางเกงขายาวผ้าลินินสีเบจ
+- Character Prompt (EN): A 62-year-old Thai male model boat craftsman, sturdy build, sun-kissed honey skin, warm kind eyes with soft smile lines, short silver-grey buzz cut hair with dark patches. Wearing a muted olive-grey short-sleeved linen shirt, dark brown canvas apron, beige linen trousers. Warm Thai home workshop lighting, 8k resolution, consistent character sheet, cinematic realistic, vertical 9:16 aspect ratio.
 
-ตัวละครที่ 2: เพชร (ลูกชายวัย 26 ปี อดีตเชฟหนุ่มที่เพิ่งล้มเหลวจากการเปิดร้านอาหารและหมดความมั่นใจในตัวเอง)
-- บุคลิก: มุ่งมั่น ทุ่มเท แต่สับสน วิตกกังวล และกดดันตัวเองเมื่อเจอความล้มเหลว
-- ลักษณะ/สีผม/ชุด: ชายหนุ่มไทยวัย 26 ปี รูปร่างสูงโปร่ง ผิวขาวเหลือง ใบหน้าอิดโรยและแววตาสับสนเศร้าหมอง ผมสั้นตัดทรงเท็กซ์เจอร์ครอปสีน้ำตาลเชสต์นัท สวมเสื้อเชิ้ตแขนยาวผ้าลินินสีน้ำตาลโอลิฟพับแขนถึงข้อศอก ปลดกระดุมสวมทับเสื้อกล้ามสีขาวด้านใน กางเกงขายาวผ้าชิโนสีเบจเข้ม
-- Character Prompt (EN): A 26-year-old Thai young man, tall and lean with pale yellow skin, weary face and sad melancholic eyes, short dark chestnut brown textured crop hairstyle. He wears an open olive-brown long-sleeve linen shirt over a plain white inner tank top, rolled sleeves to elbows, and dark beige chino trousers. Emotional defeated look, studio lighting, consistent character design sheet, vertical 9:16 aspect ratio
+ตัวละครที่ 2: น้องฟ้า (หลานสาววัย 20 ปี นักศึกษาช่างภาพที่กำลังเผชิญความล้มเหลวและท้อแท้)
+- บุคลิก: อ่อนโยน วิตกกังวล แววตาสับสนแต่มีความตั้งใจจริง
+- ลักษณะ/สีผม/ชุด: หญิงสาวไทยวัย 20 ปี รูปร่างบอบบาง ผิวขาวอมชมพู ดวงตาโตแฝงความเหนื่อยล้า ผมยาวประบ่าสีดำสนิทรวบเป็นมวยต่ำหลวมๆ เสียบปิ่นปักผมเงิน สวมเสื้อสเวตเตอร์แขนยาวคอวีไหมพรมสีฟ้าคอร์นฟลาวเวอร์หม่น (dusty cornflower blue v-neck knit cardigan) สวมทับเสื้อสายเดี่ยวสีขาวด้านใน กางเกงผ้าฝ้ายขาบานสีเทาชาร์โคล
+- Character Prompt (EN): A 20-year-old Thai female photography student, slender build, pale skin, expressive big brown eyes with a sad dejected look, jet-black shoulder-length hair tied in a loose low bun with a silver hairpin. Wearing a dusty cornflower blue v-neck knit cardigan over a white inner top, wide-leg charcoal grey cotton trousers. Warm cozy lighting, 8k resolution, consistent character sheet, cinematic realistic, vertical 9:16 aspect ratio.
 
 --------------------------------------------------
 2. บทละครและคำสั่งสร้างภาพ/วิดีโอ (5 ฉาก ขนาด 9:16)
 --------------------------------------------------
 [ฉากที่ 1: เปิดเรื่อง/ปูบรรยากาศ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) บรรยากาศชานเรือนไม้ไทยอบอุ่นยามยามเย็น แสงแดดสีทองส่องผ่านระแนงไม้ เพชรนั่งก้มหน้าอยู่บนม้านั่งไม้ สีหน้าเศร้าหมอง มือสองข้างกอดสมุดจดสูตรอาหารยับยู่ยี่ ถัดไปเล็กน้อย แม่วรรณกำลังนั่งทอผ้าฝ้ายบนโฮกทอผ้าไม้โบราณอย่างประณีตและใจเย็น เสียงกะตุกทอผ้าดังเป็นจังหวะสม่ำเสมอสร้างความสงบ
-- บทพูด/เสียงพากย์: เพชร (พึมพำเสียงแผ่ว): "ทุกอย่างพังหมดแล้วครับแม่... ร้านที่เพชรตั้งใจทำมันล้มเหลวไม่เป็นท่าเลย..."
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. In a warm traditional wooden Thai terrace during golden hour. A 26-year-old Thai young man, tall with pale yellow skin, short dark chestnut brown textured crop hair, wearing an open olive-brown long-sleeve linen shirt over a white inner tank top and dark beige chino trousers, sits melancholily on a wooden bench holding a crumpled recipe notebook. Nearby, his 50-year-old Thai mother, with short salt-and-pepper hair tied with a wooden hairpin, wearing a dark indigo navy mandarin collar shirt, muted salmon-coral apron, and charcoal grey linen trousers, operates a traditional wooden handloom. Warm golden sunlight, cinematic realism, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: Medium shot ในโรงช่างไม้ริมน้ำ ลุงสนอง (ชายไทยวัย 62 ปี...) กำลังใช้กระดาษทรายขัดตัวเรือไม้จำลองอย่างเบามือ น้องฟ้า (หญิงสาวไทยวัย 20 ปี...) นั่งก้มหน้ามองกล้องถ่ายรูปที่มีเลนส์ร้าวบนโต๊ะไม้ แววตาท้อแท้และเศร้าหมอง
+- บทพูด/เสียงพากย์: น้องฟ้า: "หนูคงไม่เหมาะกับการถ่ายภาพจริงๆ ค่ะลุง... แค่ผลงานครั้งเดียวหนูยังทำพังเลย"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot inside a cozy Thai riverside wooden workshop filled with miniature wooden boat models. Uncle Sanong, a 62-year-old Thai male craftsman with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, is gently sanding a small wooden boat hull. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan and charcoal grey trousers, sits dejectedly looking at a cracked camera lens on the wooden table. Warm golden natural sunlight streaming through wooden shutters, cinematic emotional mood.
 
 [ฉากที่ 2: ปมเล็กๆ หรือความรู้สึกในใจ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-Up แนวตั้ง (9:16) จับภาพใบหน้าของเพชรที่มีรอยยิ้มขื่นๆ และน้ำตาเอ่อคลอดวงตา เขามองดูมือตัวเองที่เคยรังสรรค์จานอาหารด้วยความภาคภูมิใจแต่บัดนี้กลับสั่นเทา แม่วรรณชะงักมือจากการทอผ้า หันมามองลูกชายด้วยสายตากรุณาและเห็นอกเห็นใจอย่างลึกซึ้ง
-- บทพูด/เสียงพากย์: เพชร: "เพชรรู้สึกเหมือนตัวเองเป็นคนล้มเหลว... ลงทุนไปตั้งเยอะ แต่กลับรักษาอะไรไว้ไม่ได้เลย สักอย่างเดียว..."
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot. A 26-year-old Thai young man with short dark chestnut brown textured crop hair, pale yellow skin, wearing an open olive-brown long-sleeve linen shirt over a white tank top. His eyes are teary with sadness and frustration, looking down at his trembling hands. Background shows soft out-of-focus wooden Thai house interior with warm ambient light, emotional dramatic tone, cinematic ultra-detailed, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: Close-up ใบหน้าของน้องฟ้าที่มีน้ำตาคลอเบาๆ เธอกำภาพถ่ายที่ถูกปฏิเสธไว้ในมือ ลุงสนองวางกระดาษทรายลง แล้วเอื้อมมือไปหยิบเรือไม้จำลองลำเก่าที่มีรอยซ่อมประณีตขึ้นมาวางตรงหน้าน้องฟ้า
+- บทพูด/เสียงพากย์: น้องฟ้า: "ทุกอย่างที่หนูพยายามทำ มันเหมือนเรือที่แล่นไปชนหินจนอับปาง... ไม่มีทางกลับมาดีเหมือนเดิมได้อีกแล้ว"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot showing Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan, teary eyes filled with self-doubt holding rejected photos. Across the table, Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair in a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, softly places a vintage miniature wooden boat with visible repair seams in front of her. Soft focus background, moody warm lighting, cinematic depth of field.
 
 [ฉากที่ 3: จุดเปลี่ยน/การกระทำหรือคำพูดที่แสดงความห่วงใย]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Close-Up แนวตั้ง (9:16) ขณะที่แม่วรรณกำลังทอผ้า เส้นด้ายฝ้ายเส้นหนึ่งเกิดตึงเกินไปจนขาดฉับ แม่วรรณไม่ได้ตกใจหรือทอดถอนใจ เธอใช้สองมือค่อยๆ หยิบปลายด้ายสองฝั่งมาผูกเป็นปมเล็กๆ อย่างประณีต ก่อนจะรินถ้วยชาสมุนไพรอุ่นๆ ยื่นส่งให้เพชรด้วยรอยยิ้มอ่อนโยน
-- บทพูด/เสียงพากย์: แม่วรรณ: "ด้ายบนโฮกทอนี้... ก็ขาดอยู่ทุกวันแหละลูก แต่แม่ไม่เคยทิ้งผืนผ้านี้เลยนะ... แค่ผูกปมใหม่ แล้วทอต่อไปถัดจากปมนั้น"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium close-up shot. A 50-year-old Thai mother with short salt-and-pepper hair with a wooden hairpin, wearing a dark indigo navy mandarin collar shirt, muted salmon-coral apron, and charcoal grey linen trousers. She gently ties a tiny tight knot on a broken cotton thread at her wooden handloom with patient hands, then offers a steaming warm ceramic tea cup to her son. Warm cozy golden lighting, emotional healing atmosphere, cinematic realism, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: Medium close-up ลุงสนองลูบเสี้ยนไม้บนลำเรือจำลองอย่างอ่อนโยน แล้วส่งสิ่วเล็กๆ กับไม้แผ่นบางให้น้องฟ้าลองช่วยเกลาชิ้นส่วนซ่อมแซม
+- บทพูด/เสียงพากย์: ลุงสนอง: "เรือลำนี้เคยรอยแตกใหญ่กว่าเลนส์ของฟ้าอีกนะ... แต่เรือที่เคยผ่านรอยแตกแล้วได้รับการดูแล มันจะแข็งแกร่งกว่าเรือที่ไม่เคยเจอคลื่นลมเลยด้วยซ้ำ"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium close-up shot. Uncle Sanong, a 62-year-old Thai male craftsman with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, gently hands a small wood carving tool to Nong Fah. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan, looks at the tool in surprise. Cozy atmosphere, warm amber glow on wooden textures, highly detailed, cinematic realistic.
 
 [ฉากที่ 4: จุดพีคฮีลใจ/คลี่คลายอารมณ์]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) แม่วรรณดึงมือของเพชรให้มากระทบสัมผัสผืนผ้าฝ้ายที่ทอสำเร็จแล้ว ให้ลูกชายลูบผ่านปมด้ายเล็กๆ ที่ถูกผูกไว้อย่างกลมกลืน แม่วางมือบนไหล่เพชรเบาๆ เพชรมองผืนผ้าด้วยความทึ่ง แววตาสับสนเริ่มเปลี่ยนเป็นความเข้าใจและความผ่อนคลาย น้ำตาแห่งความปลดล็อกไหลผ่านแก้มพร้อมรอยยิ้มบางๆ
-- บทพูด/เสียงพากย์: แม่วรรณ: "ผ้าผืนนี้สวยได้ ไม่ใช่เพราะด้ายไม่เคยขาด... แต่เพราะมันมีปมด้ายที่ถูกผูกเข้าด้วยกันต่างหาก ชีวิตเราก็เหมือนกันนะเพชร ล้มได้ แผลมีได้ แต่ไม่ได้แปลว่าทอต่อไม่ได้"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. The 50-year-old Thai mother wearing a dark indigo navy shirt, muted salmon-coral apron, and charcoal grey linen trousers gently places her son's hand on the wooden loom shutter. The 26-year-old Thai son with short dark chestnut brown hair, wearing an open olive-brown linen shirt over a white tank top, touches the woven cloth with a visible tiny thread knot. Mother warmly puts her hand on his shoulder. Son has a tear running down his smiling cheek with feeling of relief. Warm soft lighting, touching family moment, cinematic, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: Medium shot ลุงสนองและน้องฟ้าช่วยกันวางเรือไม้จำลองที่ซ่อมเสร็จแล้วลงในอ่างน้ำไม้ ลุงสนองใช้มือแกว่งน้ำให้เกิดระลอกคลื่น เรือไม้ลอยตัวและโคลงเคลงอย่างมั่นคงโดยไม่จม น้องฟ้าค่อยๆ ยิ้มออกมาด้วยความโล่งอก น้ำตาแห่งความซาบซึ้งไหลผ่านแก้ม
+- บทพูด/เสียงพากย์: น้องฟ้า: "มัน... ไม่จมจริงๆ ด้วยค่ะลุง" 
+ลุงสนอง: "เพราะรอยซ่อมไม่ได้ทำให้เรือหมดคุณค่า แต่มันคือสิ่งเตือนใจว่าเราผ่านมันมาได้ต่างหาก"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot of Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, and Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan. They are placing a small restored wooden boat into a wooden basin filled with water. Ripples form on the water as the boat floats steadily. Nong Fah smiles warmly with tear-glistening eyes. Heartwarming aesthetic, soft studio illumination.
 
 [ฉากที่ 5: บทสรุปอบอุ่น พร้อมสอดแทรกข้อคิดสอนใจในบทพูดอย่างเป็นธรรมชาติ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot แนวตั้ง (9:16) เพชรนั่งลงข้างๆ หกทอผ้า ช่วยแม่หมุนอักเก็บเส้นด้ายฝ้ายด้วยสีหน้าที่สดใส มีรอยยิ้มผ่อนคลาย แสงแดดอุ่นๆ ยามเย็นโอบล้อมสองแม่ลูก บรรยากาศเต็มไปด้วยความอบอุ่น ความหวัง และความพร้อมที่จะเริ่มต้นใหม่อีกครั้ง
-- บทพูด/เสียงพากย์: เพชร (ยิ้มอบอุ่น): "ขอบคุณครับแม่... เพชรเข้าใจแล้ว ความผิดพลาดในวันนี้ คงเป็นแค่ปมด้ายปมหนึ่ง ที่ทำให้ชีวิตเพชรมีบทเรียนและงดงามขึ้นกว่าเดิม"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot. In the warm cozy wooden Thai balcony during soft dusk. A 26-year-old Thai son with short dark chestnut brown hair, wearing an open olive-brown linen shirt over a white tank top and dark beige chinos, is happily assisting his 50-year-old Thai mother (wearing dark indigo navy shirt, salmon-coral apron) by winding cotton thread spools. Both smile warmly at each other with peaceful faces. Heartwarming atmosphere, warm glowing light, cinematic realism, vertical 9:16 aspect ratio
+- มุมกล้อง/แอ็กชัน: Wide shot (แนวตั้ง) ทั้งสองยืนมองแม่น้ำกว้างนอกชานเรือนยามเย็น น้องฟ้าเช็ดน้ำตาแล้วยกกล้องถ่ายรูปขึ้นมาปรับโฟกัสไปยังแสงพระอาทิตย์ตกดินด้วยสายตาเปี่ยมความหวัง ลุงสนองตบบ่าเธอเบาๆ ด้วยความภูมิใจ
+- บทพูด/เสียงพากย์: ลุงสนอง: "จำไว้นะฟ้า... คลื่นลมไม่ได้มาเพื่อจมเรือเรา แต่มาเพื่อฝึกให้เราเป็นกัปตันที่เก่งขึ้น"
+น้องฟ้า: "ขอบคุณนะคะลุง... หนูพร้อมจะออกเรืออีกครั้งแล้วค่ะ"
+- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Wide vertical shot on the outdoor terrace of a riverside wooden house at sunset. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan and charcoal grey trousers, holds up her camera with a hopeful confident expression, capturing the golden sunset over the river. Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, pats her shoulder gently. Golden hour sunlight, peaceful emotional conclusion, ultra-realistic visual.
 
 --------------------------------------------------
 3. ข้อคิดสอนใจ & แคปชัน
 --------------------------------------------------
-ข้อคิดสอนใจ: ชีวิตก็เหมือนผืนผ้าทอ แม้ด้ายจะขาดไปบ้าง แต่งานทอก็ไม่ต้องเริ่มต้นใหม่ เพียงแค่ผูกปมเรียนรู้ แล้วก้าวเดินต่อด้วยความอดทน
+ข้อคิดสอนใจ: รอยแผลและความผิดพลาดไม่ได้มาเพื่อทำลายเรา แต่มาเพื่อขัดเกลาให้เราแข็งแกร่งและกล้าเผชิญหน้ากับคลื่นลมชีวิต
 
 แคปชัน:
-ความผิดพลาดไม่ได้แปลว่าชีวิตพังทลาย แค่ผูกปมเรียนรู้ แล้วทอชีวิตต่อด้วยหัวใจที่เข้มแข็งกว่าเดิม 🧶❤️
-
-#ครอบครัวอบอุ่น #เส้นด้ายที่ไม่เคยขาด #ซีรีส์ฮีลใจ #ข้อคิดดีๆ #กำลังใจชีวิต #หนังสั้นแนวตั้ง
+เมื่อไหร่ที่รู้สึกว่าชีวิตเหมือนเรืออับปาง ลองหยุดพัก ซ่อมแซมหัวใจ แล้วก้าวต่อด้วยความเชื่อมั่น 🌊⛵❤️ #ครอบครัวอบอุ่น #เรือไม้ในคลื่นลม #ซีรีส์สั้นฮีลใจ #ข้อคิดดีๆ #กำลังใจ

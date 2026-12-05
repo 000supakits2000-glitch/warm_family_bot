@@ -1,53 +1,52 @@
-=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-05 ===
-ชื่อตอน: เรือไม้ในคลื่นลม
+=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-06 ===
+ชื่อตอน: แสงอุ่นในโคมกระดาษ
 
 --------------------------------------------------
 1. การออกแบบตัวละคร (Character Design - สำหรับคุมหน้าและชุดให้คงเดิม)
 --------------------------------------------------
-ตัวละครที่ 1: ลุงสนอง (ลุงวัย 62 ปี ช่างประดิษฐ์และบูรณะเรือไม้จำลองผู้ใจเย็นและสุขุม)
-- บุคลิก: ใจเย็น สงบ อบอุ่น แววตาเปี่ยมด้วยความเข้าใจและปัญญาชีวิต
-- ลักษณะ/สีผม/ชุด: ชายไทยวัย 62 ปี รูปร่างสันทัดแข็งแรง ผิวสีน้ำผึ้งกร้านแดดเล็กน้อย มีรอยยิ้มอบอุ่นรอบดวงตา ผมสั้นตัดเกรียนสีเทาเงินแซมดำ สวมเสื้อเชิ้ตแขนสั้นผ้าลินินสีเขียวขี้ม้าหม่น (muted olive-grey linen shirt) ปลดกระดุมคอ สวมทับด้วยผ้ากันเปื้อนผ้าแคนวาสสีน้ำตาลเข้ม (dark brown canvas apron) นุ่งกางเกงขายาวผ้าลินินสีเบจ
-- Character Prompt (EN): A 62-year-old Thai male model boat craftsman, sturdy build, sun-kissed honey skin, warm kind eyes with soft smile lines, short silver-grey buzz cut hair with dark patches. Wearing a muted olive-grey short-sleeved linen shirt, dark brown canvas apron, beige linen trousers. Warm Thai home workshop lighting, 8k resolution, consistent character sheet, cinematic realistic, vertical 9:16 aspect ratio.
+ตัวละครที่ 1: ลุงพร้อม (ลุงวัย 65 ปี ช่างประดิษฐ์โคมไฟไม้ไผ่และกระดาษสาโบราณผู้เปี่ยมด้วยความเมตตาและสุขุม)
+- บุคลิก: ใจเย็น พูดจานุ่มนวล ยิ้มง่าย มีสายตาที่มองทะลุความทุกข์ของผู้อื่นด้วยความอ่อนโยน
+- ลักษณะ/สีผม/ชุด: ชายชราไทยวัย 65 ปี รูปร่างผอมสูงหลังตรง ผิวสีน้ำผึ้งกร้านแดดเล็กน้อย มีริ้วรอยลึกรอบดวงตาที่บ่งบอกถึงความใจดี สวมแว่นสายตากรอบกลมทองเหลือง ผมสีขาวเงินปนเทาตัดสั้นหวีเรียบ สวมเสื้อเชิ้ตแขนสั้นผ้าฝ้ายย้อมเปลือกไม้สีน้ำตาลอมส้มอิฐอ่อน (pale rust orange) สวมทับเสื้อกล้ามสีขาวด้านใน กางเกงขายาวผ้าลินินสีน้ำตาลช็อกโกแลตเข้ม (dark chocolate brown)
+- Character Prompt (EN): 65-year-old Thai craftsman man, slender and tall posture, sun-warmed honey skin with gentle laugh lines around eyes, wearing brass circular spectacles, neat short silver-white and grey combed hair. Wearing a pale rust-orange textured cotton short-sleeve buttoned shirt over a white undershirt, paired with dark chocolate brown loose linen trousers. Gentle and compassionate demeanor, authentic Thai workshop studio setting, vertical 9:16 aspect ratio
 
-ตัวละครที่ 2: น้องฟ้า (หลานสาววัย 20 ปี นักศึกษาช่างภาพที่กำลังเผชิญความล้มเหลวและท้อแท้)
-- บุคลิก: อ่อนโยน วิตกกังวล แววตาสับสนแต่มีความตั้งใจจริง
-- ลักษณะ/สีผม/ชุด: หญิงสาวไทยวัย 20 ปี รูปร่างบอบบาง ผิวขาวอมชมพู ดวงตาโตแฝงความเหนื่อยล้า ผมยาวประบ่าสีดำสนิทรวบเป็นมวยต่ำหลวมๆ เสียบปิ่นปักผมเงิน สวมเสื้อสเวตเตอร์แขนยาวคอวีไหมพรมสีฟ้าคอร์นฟลาวเวอร์หม่น (dusty cornflower blue v-neck knit cardigan) สวมทับเสื้อสายเดี่ยวสีขาวด้านใน กางเกงผ้าฝ้ายขาบานสีเทาชาร์โคล
-- Character Prompt (EN): A 20-year-old Thai female photography student, slender build, pale skin, expressive big brown eyes with a sad dejected look, jet-black shoulder-length hair tied in a loose low bun with a silver hairpin. Wearing a dusty cornflower blue v-neck knit cardigan over a white inner top, wide-leg charcoal grey cotton trousers. Warm cozy lighting, 8k resolution, consistent character sheet, cinematic realistic, vertical 9:16 aspect ratio.
+ตัวละครที่ 2: ตะวัน (หลานชายวัย 22 ปี นักศึกษาจบใหม่สาขาแอนิเมชันที่เพิ่งถูกปฏิเสธผลงานธีสิสและกำลังสูญเสียความเชื่อมั่นในตัวเอง)
+- บุคลิก: มุ่งมั่นแต่เก็บความรู้สึก เคร่งเครียด กดดันตัวเองง่าย เปราะบางเมื่อเผชิญความล้มเหลว
+- ลักษณะ/สีผม/ชุด: ชายหนุ่มไทยวัย 22 ปี รูปร่างโปร่ง ผิวขาวเหลือง ใบหน้าเรียวแฝงความเหนื่อยล้า ขอบตาคล้ำเล็กน้อย ผมสั้นหนาสีน้ำตาลประกายแดงมอคค่า (mocha reddish-brown) แสกข้างปล่อยปอยตกลงมาระคิ้ว สวมเสื้อฮู้ดดี้แขนยาวผ้าฟลีซเนื้อบางสีเขียวมะนาวหม่นซีด (faded dusty lime green hoodie) รูดซิปครึ่งอก สวมทับกางเกงยีนส์ฟอกสีดำกราไฟต์ทรงสลิม (graphite black washed jeans)
+- Character Prompt (EN): 22-year-old Thai young man, lean build, light yellowish skin, weary sensitive facial features with slight dark under-eye shadows, thick short mocha reddish-brown hair styled with soft side-swept fringe touching eyebrows. Wearing a faded dusty lime green zip-neck fleece hoodie over slim graphite black washed jeans. Troubled, vulnerable and introverted expression, vertical 9:16 aspect ratio
 
 --------------------------------------------------
 2. บทละครและคำสั่งสร้างภาพ/วิดีโอ (5 ฉาก ขนาด 9:16)
 --------------------------------------------------
 [ฉากที่ 1: เปิดเรื่อง/ปูบรรยากาศ]
-- มุมกล้อง/แอ็กชัน: Medium shot ในโรงช่างไม้ริมน้ำ ลุงสนอง (ชายไทยวัย 62 ปี...) กำลังใช้กระดาษทรายขัดตัวเรือไม้จำลองอย่างเบามือ น้องฟ้า (หญิงสาวไทยวัย 20 ปี...) นั่งก้มหน้ามองกล้องถ่ายรูปที่มีเลนส์ร้าวบนโต๊ะไม้ แววตาท้อแท้และเศร้าหมอง
-- บทพูด/เสียงพากย์: น้องฟ้า: "หนูคงไม่เหมาะกับการถ่ายภาพจริงๆ ค่ะลุง... แค่ผลงานครั้งเดียวหนูยังทำพังเลย"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot inside a cozy Thai riverside wooden workshop filled with miniature wooden boat models. Uncle Sanong, a 62-year-old Thai male craftsman with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, is gently sanding a small wooden boat hull. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan and charcoal grey trousers, sits dejectedly looking at a cracked camera lens on the wooden table. Warm golden natural sunlight streaming through wooden shutters, cinematic emotional mood.
+- มุมกล้อง/แอ็กชัน: Medium shot ในห้องทำงานช่างไม้ไผ่โบราณที่อบอวลด้วยแสงแดดยามเย็น ลุงพร้อมนั่งอยู่บนตั่งไม้ต่ำ กำลังใช้มีดเหลาโครงไม้ไผ่บางๆ เป็นโครงโคมไฟทรงกลมอย่างประณีต ฝุ่นละอองสีทองลอยละล่องในลำแสง เสียงเคาะไม้ไผ่ดังก้องเบาๆ ประตูด้านหลังเปิดออก ตะวันก้าวเข้ามาเงียบๆ พร้อมเป้สะพายหลังใบหนัก ใบหน้าก้มต่ำ แววตาหม่นหมอง
+- บทพูด/เสียงพากย์: ลุงพร้อม: (ไม่เงยหน้าแต่ยิ้มบางๆ) "กลับมาแล้วเหรอเจ้าตะวัน... กลิ่นขี้กบไผ่หอมสู้กลิ่นกรุงเทพฯ ได้ไหมล่ะเรา"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 medium shot, interior of a rustic Thai bamboo lamp workshop during golden hour with warm amber sunlight beams and glowing dust motes. A 65-year-old Thai craftsman man with neat short silver-white and grey hair, wearing brass round glasses, pale rust-orange cotton shirt, and dark chocolate brown linen trousers, sitting on a wooden bench carving fine bamboo strips. In the background door, a 22-year-old Thai young man with short mocha reddish-brown hair with soft fringe, wearing a faded dusty lime green zip-neck hoodie and graphite black washed jeans, walks in carrying a heavy backpack with slumped shoulders and a melancholic expression. Warm peaceful atmosphere, vertical 9:16 aspect ratio
 
 [ฉากที่ 2: ปมเล็กๆ หรือความรู้สึกในใจ]
-- มุมกล้อง/แอ็กชัน: Close-up ใบหน้าของน้องฟ้าที่มีน้ำตาคลอเบาๆ เธอกำภาพถ่ายที่ถูกปฏิเสธไว้ในมือ ลุงสนองวางกระดาษทรายลง แล้วเอื้อมมือไปหยิบเรือไม้จำลองลำเก่าที่มีรอยซ่อมประณีตขึ้นมาวางตรงหน้าน้องฟ้า
-- บทพูด/เสียงพากย์: น้องฟ้า: "ทุกอย่างที่หนูพยายามทำ มันเหมือนเรือที่แล่นไปชนหินจนอับปาง... ไม่มีทางกลับมาดีเหมือนเดิมได้อีกแล้ว"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot showing Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan, teary eyes filled with self-doubt holding rejected photos. Across the table, Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair in a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, softly places a vintage miniature wooden boat with visible repair seams in front of her. Soft focus background, moody warm lighting, cinematic depth of field.
+- มุมกล้อง/แอ็กชัน: Close-up สลับระหว่างใบหน้าของตะวันและมือที่กำลังสั่นเล็กน้อย ตะวันทิ้งตัวลงนั่งบนม้านั่งไม้ข้างๆ ลุงพร้อม มือเขากำสายกระเป๋าเป้แน่น ก่อนจะหยิบแฟ้มใส่ภาพวาดคอนเซปต์แอนิเมชันที่มีตราประทับสีแดงว่า 'ไม่ผ่านการประเมิน' ออกมาวางคว่ำลงบนโต๊ะ ดวงตาของเขาเอ่อคลอด้วยน้ำตาแห่งความสิ้นหวัง
+- บทพูด/เสียงพากย์: ตะวัน: (เสียงสั่นเครือ) "ลุงพร้อมครับ... แสงสว่างในตัวผมมันคงดับไปแล้ว ผมทุ่มทำมันทั้งปี แต่เขากลับบอกว่ามันมืดมนเกินไป ไร้ความหวัง... ผมคงไม่เหมาะกับทางนี้"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 emotional close-up shot. A 22-year-old Thai young man with short mocha reddish-brown hair, wearing a faded dusty lime green hoodie, sitting on a weathered wooden stool with trembling hands resting on a rejected portfolio binder marked with red review stamps. Eyes glistening with unshed tears, jaw clenched in bitter despair. In the soft-focused background, soft warm evening glow fills the traditional workshop with bamboo shavings on the floor, vertical 9:16 aspect ratio
 
 [ฉากที่ 3: จุดเปลี่ยน/การกระทำหรือคำพูดที่แสดงความห่วงใย]
-- มุมกล้อง/แอ็กชัน: Medium close-up ลุงสนองลูบเสี้ยนไม้บนลำเรือจำลองอย่างอ่อนโยน แล้วส่งสิ่วเล็กๆ กับไม้แผ่นบางให้น้องฟ้าลองช่วยเกลาชิ้นส่วนซ่อมแซม
-- บทพูด/เสียงพากย์: ลุงสนอง: "เรือลำนี้เคยรอยแตกใหญ่กว่าเลนส์ของฟ้าอีกนะ... แต่เรือที่เคยผ่านรอยแตกแล้วได้รับการดูแล มันจะแข็งแกร่งกว่าเรือที่ไม่เคยเจอคลื่นลมเลยด้วยซ้ำ"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium close-up shot. Uncle Sanong, a 62-year-old Thai male craftsman with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, gently hands a small wood carving tool to Nong Fah. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan, looks at the tool in surprise. Cozy atmosphere, warm amber glow on wooden textures, highly detailed, cinematic realistic.
+- มุมกล้อง/แอ็กชัน: Medium Close-up ลุงพร้อมวางมีดเหลาไม้ไผ่ลงช้าๆ หันมามองหลานชายด้วยสายตาอ่อนโยนเปี่ยมเมตตา ลุงพร้อมเอื้อมมือไปหยิบแผ่นกระดาษสาสีขาวขุ่นที่ขอบมีรอยฉีกขาดและคราบด่างธรรมชาติ นำมาทากาวแป้งเปียกเบาๆ แล้วยื่นแปรงขนกระต่ายให้นุ่มๆ ในมือตะวันอย่างใจเย็น
+- บทพูด/เสียงพากย์: ลุงพร้อม: "ตะวันเอ๊ย... กระดาษสาแผ่นนี้มันไม่ได้เรียบเนียนเหมือนกระดาษโรงงาน มีทั้งรอยเยื่อไม้ มีทั้งตามด แต่รู้ไหม ทำไมคนถึงยังอยากได้มันไปทำโคมไฟ?"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 medium close-up shot. The 65-year-old Thai craftsman man with brass spectacles, neat silver-white hair, in pale rust-orange shirt and dark chocolate brown trousers, gently setting down his carving knife. He tenderly hands a handmade mulberry paper sheet with natural fiber textures and a soft brush to the 22-year-old Thai young man with mocha reddish-brown hair in faded dusty lime green hoodie. Compassionate grandfatherly gaze, soft golden ambient workshop lighting, vertical 9:16 aspect ratio
 
 [ฉากที่ 4: จุดพีคฮีลใจ/คลี่คลายอารมณ์]
-- มุมกล้อง/แอ็กชัน: Medium shot ลุงสนองและน้องฟ้าช่วยกันวางเรือไม้จำลองที่ซ่อมเสร็จแล้วลงในอ่างน้ำไม้ ลุงสนองใช้มือแกว่งน้ำให้เกิดระลอกคลื่น เรือไม้ลอยตัวและโคลงเคลงอย่างมั่นคงโดยไม่จม น้องฟ้าค่อยๆ ยิ้มออกมาด้วยความโล่งอก น้ำตาแห่งความซาบซึ้งไหลผ่านแก้ม
-- บทพูด/เสียงพากย์: น้องฟ้า: "มัน... ไม่จมจริงๆ ด้วยค่ะลุง" 
-ลุงสนอง: "เพราะรอยซ่อมไม่ได้ทำให้เรือหมดคุณค่า แต่มันคือสิ่งเตือนใจว่าเราผ่านมันมาได้ต่างหาก"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot of Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, and Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan. They are placing a small restored wooden boat into a wooden basin filled with water. Ripples form on the water as the boat floats steadily. Nong Fah smiles warmly with tear-glistening eyes. Heartwarming aesthetic, soft studio illumination.
+- มุมกล้อง/แอ็กชัน: Close-up ลุงพร้อมจุดเทียนไขเล่มเล็กใส่เข้าไปในโครงโคมไม้ไผ่ที่ขึงด้วยกระดาษสาผืนมีตำหนินั้น แล้วค่อยๆ หรี่ไฟในห้องลง แสงเปลวเทียนส่องผ่านเยื่อกระดาษหยาบๆ เกิดเป็นลวดลายเงาไม้ที่อ่อนโยน อบอุ่น และสวยงามจับใจ ตะวันเบิกตากว้าง แสงสีส้มทองสะท้อนในดวงตาที่เคยหม่นหมอง น้ำตาหยดหนึ่งไหลอาบแก้มด้วยความตื้นตัน หัวใจที่หนักอึ้งเริ่มคลายตัว
+- บทพูด/เสียงพากย์: ลุงพร้อม: "เพราะกระดาษที่สมบูรณ์แบบ แสงจะส่องผ่านทื่อๆ แต่กระดาษที่มีรอย มีตำหนิ มีความหนาบางไม่เท่ากันต่างหาก... ที่ทำให้แสงเทียนข้างในมีมิติและดูอบอุ่นจับใจ"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 close-up shot, dramatic and warm lighting. A rustic handmade bamboo and mulberry paper lantern glowing from within by candlelight in the dimming workshop. The soft warm amber light shines through textured fibers, casting poetic organic shadows. The 22-year-old Thai young man with short mocha reddish-brown hair in a faded dusty lime green hoodie gazes at the glowing lantern, eyes wide with awe and gentle tears glistening on his cheek, reflections of golden light flickering in his eyes. Emotional breakthrough atmosphere, vertical 9:16 aspect ratio
 
 [ฉากที่ 5: บทสรุปอบอุ่น พร้อมสอดแทรกข้อคิดสอนใจในบทพูดอย่างเป็นธรรมชาติ]
-- มุมกล้อง/แอ็กชัน: Wide shot (แนวตั้ง) ทั้งสองยืนมองแม่น้ำกว้างนอกชานเรือนยามเย็น น้องฟ้าเช็ดน้ำตาแล้วยกกล้องถ่ายรูปขึ้นมาปรับโฟกัสไปยังแสงพระอาทิตย์ตกดินด้วยสายตาเปี่ยมความหวัง ลุงสนองตบบ่าเธอเบาๆ ด้วยความภูมิใจ
-- บทพูด/เสียงพากย์: ลุงสนอง: "จำไว้นะฟ้า... คลื่นลมไม่ได้มาเพื่อจมเรือเรา แต่มาเพื่อฝึกให้เราเป็นกัปตันที่เก่งขึ้น"
-น้องฟ้า: "ขอบคุณนะคะลุง... หนูพร้อมจะออกเรืออีกครั้งแล้วค่ะ"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Wide vertical shot on the outdoor terrace of a riverside wooden house at sunset. Nong Fah, a 20-year-old Thai female with jet-black shoulder-length hair in a low bun, wearing a dusty cornflower blue v-neck knit cardigan and charcoal grey trousers, holds up her camera with a hopeful confident expression, capturing the golden sunset over the river. Uncle Sanong, a 62-year-old Thai male with short silver-grey buzz cut hair, wearing a muted olive-grey short-sleeved linen shirt and dark brown canvas apron, pats her shoulder gently. Golden hour sunlight, peaceful emotional conclusion, ultra-realistic visual.
+- มุมกล้อง/แอ็กชัน: Wide shot ถ่ายจากมุมต่ำขึ้นด้านบน ทั้งสองคนนั่งเคียงข้างกัน โคมไฟกระดาษสาส่องประกายอบอุ่นอยู่ตรงกลาง ตะวันหยิบดินสอขึ้นมาจรดลงบนสมุดสเก็ตช์ภาพ ลุงพร้อมเอื้อมมืออบอุ่นไปแตะบ่าหลานชายเบาๆ ตะวันระบายยิ้มออกมาได้ในรอบหลายเดือน บรรยากาศอบอวลไปด้วยความหวังและความรักในครอบครัว
+- บทพูด/เสียงพากย์: ตะวัน: "ขอบคุณครับลุงพร้อม... ผมเข้าใจแล้ว รอยแผลพวกนี้ไม่ได้ทำให้ผมไร้ค่า แต่มันกำลังทำให้แสงของผมไม่เหมือนใคร"
+ลุงพร้อม: "จำไว้นะลูก... ชีวิตเราไม่ได้พังเพราะมีรอยร้าว แต่รอยร้าวนั่นแหละ คือทางที่แสงสว่างจะส่องออกมา"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 heartwarming wide shot. Inside the cozy wooden Thai workshop at twilight, the 65-year-old Thai craftsman man in pale rust-orange shirt and dark chocolate brown trousers gently places a hand of encouragement on the shoulder of the 22-year-old Thai young man with mocha reddish-brown hair in faded dusty lime green hoodie. The young man smiles peacefully while sketching in an open notebook on the wooden worktable beside the glowing handmade lantern. Tender familial bond, warm golden interior glow contrast with twilight blue outside window, vertical 9:16 aspect ratio
 
 --------------------------------------------------
 3. ข้อคิดสอนใจ & แคปชัน
 --------------------------------------------------
-ข้อคิดสอนใจ: รอยแผลและความผิดพลาดไม่ได้มาเพื่อทำลายเรา แต่มาเพื่อขัดเกลาให้เราแข็งแกร่งและกล้าเผชิญหน้ากับคลื่นลมชีวิต
+ข้อคิดสอนใจ: อย่ากลัวความล้มเหลวหรือรอยแผลในชีวิต เพราะบางครั้ง 'รอยร้าว' คือหนทางเดียวที่ทำให้แสงสว่างในตัวเราส่องประกายงดงามที่สุด
 
 แคปชัน:
-เมื่อไหร่ที่รู้สึกว่าชีวิตเหมือนเรืออับปาง ลองหยุดพัก ซ่อมแซมหัวใจ แล้วก้าวต่อด้วยความเชื่อมั่น 🌊⛵❤️ #ครอบครัวอบอุ่น #เรือไม้ในคลื่นลม #ซีรีส์สั้นฮีลใจ #ข้อคิดดีๆ #กำลังใจ
+ในวันที่รู้สึกว่าตัวเองไม่สมบูรณ์แบบ... จำไว้ว่าแสงเทียนที่งดงามที่สุด มักส่องผ่านกระดาษที่มีรอยเยื่อไม้เสมอ 🏮✨ ส่งต่อกำลังใจให้ทุกคนที่กำลังเหนื่อยล้านะครับ #ครอบครัวอบอุ่น #แสงอุ่นในโคมกระดาษ #ละครสั้นฮีลใจ #พลังใจ #ข้อคิดเตือนสติ #เรื่องนี้ดีต่อใจ

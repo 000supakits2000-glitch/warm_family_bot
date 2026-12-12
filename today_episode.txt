@@ -1,51 +1,55 @@
-=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-09 ===
-ชื่อตอน: ทำนองของสายซอ
+=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-12 ===
+ชื่อตอน: รอยเชื่อมของถ้วยชา
 
 --------------------------------------------------
 1. การออกแบบตัวละคร (Character Design - สำหรับคุมหน้าและชุดให้คงเดิม)
 --------------------------------------------------
-ตัวละครที่ 1: น้าเชษฐ์ (น้าชายวัย 46 ปี ช่างซ่อมและตั้งสายเครื่องดนตรีไทยโบราณผู้ใจเย็นและรักความสุนทรีย์)
-- บุคลิก: สุขุม อ่อนโยน มีเมตตา มองโลกด้วยความเข้าใจ และผ่อนคลาย
-- ลักษณะ/สีผม/ชุด: ชายไทยวัย 46 ปี รูปร่างสันทัด ผิวสีน้ำผึ้ง มีรอยยิ้มอบอุ่นและริ้วรอยยิ้มรอบดวงตา มีหนวดเคราสั้นตัดเรียบร้อย ผมสั้นสีดำแซมเทาดอกเลาที่ขมับ สวมเสื้อเชิ้ตแขนสั้นผ้าฝ้ายสีน้ำตาลมัสตาร์ดหม่น (dusty mustard yellow linen shirt) ปลดกระดุมคอ สวมทับด้วยผ้ากันเปื้อนผ้าฝ้ายสีน้ำเงินกรมท่าเข้ม (dark navy blue cotton apron) นุ่งกางเกงผ้าลินินขายาวสีเทาอ่อน (light grey linen trousers)
-- Character Prompt (EN): A 46-year-old Thai man named Nachaet, medium build, warm honey-toned skin, gentle smiling eyes with subtle crow's feet, neatly trimmed short beard and mustache, short black hair with subtle gray hair at the temples. Wearing a dusty mustard yellow linen short-sleeve shirt with open collar, covered by a dark navy blue cotton apron, and light grey linen trousers. Calm, warm, craftsman vibe, studio lighting, vertical 9:16 aspect ratio.
+ตัวละครที่ 1: ลุงเก่ง (ลุงวัย 57 ปี ช่างซ่อมเครื่องเคลือบดินเผาโบราณด้วยเทคนิคคินสึงิ (Kintsugi) แบบประยุกต์ไทย)
+- บุคลิก: สุขุม อบอุ่น พูดน้อยแต่จริงใจ มีความประณีตและมองเห็นความงดงามในรอยแตกร้าวของชีวิต
+- ลักษณะ/สีผม/ชุด: ชายไทยวัย 57 ปี รูปร่างสันทัด ผิวสองสีเนียน มีริ้วรอยยิ้มลึกและแววตาเปี่ยมเมตตา ผมสั้นดัดลอนศกสีเทาควันบุหรี่แซมดำธรรมชาติ สวมแว่นสายตากรอบสี่เหลี่ยมมนสีทองแดง สวมเสื้อเชิ้ตแขนสั้นผ้าฝ้ายย้อมครามลายตารางมัดหมี่สีครามแกมเทา (indigo and slate-grey grid plaid linen shirt) สวมทับด้วยผ้ากันเปื้อนช่างผ้าลินินสีน้ำตาลคาราเมลเข้ม (dark caramel brown linen apron) กางเกงขายาวผ้าฝ้ายทรงกระบอกสีเขียวขี้ม้าอ่อน (pale sage green cotton trousers)
+- Character Prompt (EN): A 57-year-old Thai man, artisan craftsman, medium build, healthy warm tan skin, kind eyes with warm smile lines, wearing thin copper-rimmed rectangular spectacles, short naturally wavy smoke-grey and black hair neatly styled. Wearing an indigo and slate-grey grid plaid linen short-sleeved shirt under a dark caramel brown linen artisan apron, paired with pale sage green cotton trousers. Calm, gentle, wise aura, cinematic studio lighting, vertical 9:16 aspect ratio.
 
-ตัวละครที่ 2: น้องขวัญ (หลานสาววัย 18 ปี นักเรียนมัธยมปลายสายดนตรีสากลที่เพิ่งประสบอุบัติเหตุสายไวโอลินขาดกลางเวทีจนสูญเสียความมั่นใจ)
-- บุคลิก: มุ่งมั่น ตั้งใจสูง กดดันตัวเอง วิตกกังวลและแฝงความเปราะบาง
-- ลักษณะ/สีผม/ชุด: เด็กสาวไทยวัย 18 ปี รูปร่างบอบบาง ผิวขาวเหลือง ดวงตาโตแววตาอ่อนล้าและกังวล ผมยาวสลวยสีดำสนิทรวบเป็นเปียเดี่ยวสองข้างผูกด้วยโบว์ไหมพรมสีเขียวโอลีฟ (olive green yarn ribbons) มีหน้าม้าบางซีทรู สวมเสื้อคาร์ดิแกนไหมพรมแขนยาวสีครีมเนย (butter cream knit cardigan) สวมทับเสื้อยืดสีขาว กางเกงยีนส์เอวสูงทรงกระบอกสีฟ้าอ่อน (light blue denim jeans)
-- Character Prompt (EN): An 18-year-old Thai girl named Nong Kwan, slender build, fair yellowish skin, large expressive eyes showing anxiety, long straight jet-black hair styled into twin side braids tied with olive green yarn ribbons, thin see-through front bangs. Wearing a soft butter cream knit long-sleeve cardigan over a white t-shirt, and high-waisted light blue straight denim jeans. Melancholic yet sweet vibe, studio lighting, vertical 9:16 aspect ratio.
+ตัวละครที่ 2: อาร์ม (หลานชายวัย 21 ปี นักศึกษาสาขาออกแบบผลิตภัณฑ์ที่เพิ่งถูกปฏิเสธผลงานประกวดระดับประเทศจนแตกสลาย)
+- บุคลิก: เป็นคนมุ่งมั่น ช่างคิด แต่กดดันตัวเองจนแบกรับความล้มเหลวไม่ไหว รู้สึกว่าตัวเองไม่มีค่าเมื่อทำพลาด
+- ลักษณะ/สีผม/ชุด: ชายหนุ่มไทยวัย 21 ปี รูปร่างสูงโปร่ง ผิวขาวเหลือง ใบหน้าเรียวมีเสน่ห์แต่แววตาหม่นหมองและสิ้นหวัง ผมสั้นตัดทรงทูบล็อกสีน้ำตาลประกายทองแดงอบอุ่น (warm copper-brown two-block haircut) ปล่อยหน้าม้าปรกหน้าผากเบาๆ สวมเสื้อสเวตเตอร์ถักไหมพรมคอกลมทรงโอเวอร์ไซส์สีแดงเบอร์กันดีตุ่น (dusty burgundy red knit sweater) กางเกงผ้าคอตตอนขายาวสีครีมวานิลลา (warm vanilla cream cotton trousers)
+- Character Prompt (EN): A 21-year-old Thai young man, tall and slender build, pale warm skin tone, handsome slender face with deeply disheartened and melancholic eyes, styled with warm copper-brown two-block layered haircut with soft bangs over forehead. Wearing an oversized dusty burgundy red knit sweater and loose warm vanilla cream cotton trousers. Vulnerable, gentle, artistic vibe, warm indoor lighting, vertical 9:16 aspect ratio.
 
 --------------------------------------------------
 2. บทละครและคำสั่งสร้างภาพ/วิดีโอ (5 ฉาก ขนาด 9:16)
 --------------------------------------------------
 [ฉากที่ 1: เปิดเรื่อง/ปูบรรยากาศ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Shot ในเรือนไม้ทรงไทยบรรยากาศอบอุ่น น้าเชษฐ์นั่งบนม้านั่งไม้กำลังใช้สลักปรับสายซอด้วงอย่างละเมียดละไม มีแสงแดดอ่อนยามบ่ายส่องผ่านกรงสลักไม้ น้องขวัญเดินเข้ามาเงียบๆ ในมืออุ้มกระเป๋าใส่ไวโอลินไว้แน่น ใบหน้าเต็มไปด้วยความเศร้าสร้อย
-- บทพูด/เสียงพากย์: น้าเชษฐ์: "อ้าว... ขวัญ เข้ามาก่อนสิจ๊ะ ลมข้างนอกมันตึง มานั่งพักกินน้ำเย็นๆ ก่อน"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium shot of a warm traditional Thai wooden workshop. Nachaet, a 46-year-old Thai man with short black hair with gray temples, wearing a dusty mustard yellow linen shirt, dark navy blue apron, and light grey linen trousers, is carefully tuning a traditional Thai wooden fiddle (Saw Duang). Sunlight filters through wooden louvers. Nong Kwan, an 18-year-old Thai girl with long black hair in twin braids tied with olive green yarn ribbons, wearing a butter cream knit cardigan and light blue denim jeans, walks in quietly holding a violin case tightly, looking sad and tired.
+- มุมกล้อง/แอ็กชัน: Medium shot ในห้องสตูดิโองานไม้และเครื่องเคลือบดินเผา แสงแดดยามบ่ายส่องกระทบโต๊ะไม้ ลุงเก่งกำลังนั่งขัดรอยเชื่อมบนถ้วยศิลาดลอย่างใจเย็น ประตูเปิดออกเบาๆ อาร์มเดินเข้ามาด้วยท่าทางหมดเรี่ยวแรง ถือซองจดหมายปฏิเสธผลงานที่ถูกขยำจนยับไว้ในมือ
+- บทพูด/เสียงพากย์: อาร์ม: (เสียงสั่นเครือ แววตาว่างเปล่า) "ลุงเก่งครับ... ผมคงไม่เหมาะกับงานนี้จริงๆ... ผมพังทุกอย่างไปหมดแล้ว"
+- Image/Video Prompt (EN): A medium shot in a cozy Thai craft workshop filled with shelves of pottery and soft afternoon golden sunlight. A 57-year-old Thai artisan man with short wavy smoke-grey hair, thin copper spectacles, wearing an indigo and slate-grey grid plaid linen shirt and dark caramel brown linen apron, sits calmly at a wooden workbench. A 21-year-old Thai young man with warm copper-brown two-block hair, wearing an oversized dusty burgundy red knit sweater and vanilla cream cotton trousers, enters slowly with a dejected posture, clutching a crumpled letter, looking deeply heartbroken. Warm cinematic lighting, vertical 9:16 aspect ratio.
 
 [ฉากที่ 2: ปมเล็กๆ หรือความรู้สึกในใจ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-up สลับระหว่างใบหน้าของขวัญที่มีน้ำตาคลอ และมือของเธอที่เปิดกล่องไวโอลินเผยให้เห็นสายไวโอลินที่ขาดสะบั้น ขวัญก้มหน้าถอนหายใจยาวด้วยความรู้สึกว่าตัวเองล้มเหลว
-- บทพูด/เสียงพากย์: น้องขวัญ: "น้าเชษฐ์คะ... หนูซ้อมหนักมาเป็นปี แต่พอขึ้นเวที สายมันกลับขาดเปรี๊ยะต่อหน้ากรรมการ... หนูคงไม่เหมาะกับดนตรีอีกแล้วค่ะ"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot showing an open violin case revealing a broken string. Nong Kwan, an 18-year-old Thai girl with fair yellowish skin, twin braids with olive green yarn ribbons, wearing a butter cream knit cardigan, looks down with teary eyes and deep despair. Nachaet, a 46-year-old Thai man in a dusty mustard yellow linen shirt and navy blue apron, watches her with deep compassion and warm understanding.
+- มุมกล้อง/แอ็กชัน: Close-up ใบหน้าของอาร์มที่น้ำตาคลอเบ้า มือของเขาสั่นขณะวางซองจดหมายและรูปโมเดลที่แตกหักลงบนโต๊ะ ตัดสลับภาพ Medium close-up ของลุงเก่งที่เงยหน้ามองหลานด้วยสายตาอ่อนโยน ไร้การตัดสิน ก่อนที่ลุงเก่งจะหยิบชิ้นส่วนถ้วยกระเบื้องเคลือบสีขาวไข่มุกที่แตกร้าวออกเป็นหลายเสี่ยงขึ้นมาวางตรงหน้าอาร์ม
+- บทพูด/เสียงพากย์: อาร์ม: "ทั้งที่พยายามแทบตาย แข่งขันมาครึ่งปี แต่กรรมการบอกว่าผลงานผมมีจุดบกพร่องที่แก้ไม่ได้... ทุกอย่างมันแตกเป็นเสี่ยงๆ เหมือนเศษขยะเลยครับ"
+ลุงเก่ง: (ยิ้มบางๆ อย่างอบอุ่น) "แล้วถ้วยชิ้นนี้ล่ะอาร์ม... มันดูเหมือนขยะไหม?"
+- Image/Video Prompt (EN): Close-up of a 21-year-old Thai young man with warm copper-brown hair and an oversized dusty burgundy red knit sweater, tearful eyes looking down in despair. Switching to a medium close-up of a 57-year-old Thai man with smoke-grey hair, copper spectacles, wearing an indigo and slate-grey plaid shirt and dark caramel apron, placing broken shards of a pale celadon ceramic bowl gently onto a rustic wooden table between them. Delicate dust motes floating in afternoon sunbeam, emotional intimate tone, vertical 9:16 aspect ratio.
 
 [ฉากที่ 3: จุดเปลี่ยน/การกระทำหรือคำพูดที่แสดงความห่วงใย]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium Two-Shot น้าเชษฐ์วางซอในมือลงอย่างเบามือ แล้วหยิบเอายางสนกับด้ายตั้งสายซอส่งให้ขวัญ พร้อมกวักมือเรียกให้ขวัญขยับเข้ามานั่งข้างๆ โต๊ะทำงาน
-- บทพูด/เสียงพากย์: น้าเชษฐ์: "ลองมาช่วยน้าตั้งสายซอนี้หน่อยสิ... รู้ไหมขวัญ สายที่ดึงจนตึงเกินไปเพราะอยากให้เสียงดังที่สุด มันมักจะขาดเป็นสายแรกเสมอแหละ"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Medium two-shot inside the warm wooden room. Nachaet, a 46-year-old Thai man wearing a dusty mustard yellow shirt and dark navy blue apron, gently hands rosin and string tuning tools to Nong Kwan. Nong Kwan, an 18-year-old Thai girl with twin braids with olive green ribbons and a butter cream knit cardigan, sits down next to him, looking at the fiddle tools with curiosity and softening eyes. Warm golden sunlight background.
+- มุมกล้อง/แอ็กชัน: Medium shot ลุงเก่งหยิบพู่กันจุ่มยางรักธรรมชาติผสมผงทองคำแท้ประกายระยิบระยับ แล้วยื่นด้ามพู่กันให้อาร์มอย่างอ่อนโยน ลุงเก่งจับมือของอาร์มที่กำลังสั่น นำทางพู่กันแต้มลงไปประสานรอยแตกของเศษถ้วยดินเผาช้าๆ
+- บทพูด/เสียงพากย์: ลุงเก่ง: "ของที่แตกหัก ไม่ได้แปลว่าหมดคุณค่าเสมอไปนะ... คนโบราณเขาไม่ทิ้ง แต่เขาใช้ทองคำมาเชื่อมรอยร้าวพวกนี้ เพื่อบอกว่าความเจ็บปวดที่ผ่านมารวมเป็นส่วนหนึ่งของความงาม"
+อาร์ม: (มองรอยทองบนเซรามิก แววตาเริ่มสั่นไหวด้วยความรู้สึก) "รอยแตก... ก็สวยได้เหรอครับ?"
+- Image/Video Prompt (EN): Medium shot of the 57-year-old Thai uncle with smoke-grey wavy hair, copper glasses, and caramel linen apron, gently holding the trembling hand of the 21-year-old Thai nephew in dusty burgundy red knit sweater, guiding a fine paintbrush dipped in gleaming gold lacquer (Kintsugi method) along the fracture line of broken white ceramic pottery. Warm focused light on the golden seam, tender and supportive moment, vertical 9:16 aspect ratio.
 
 [ฉากที่ 4: จุดพีคฮีลใจ/คลี่คลายอารมณ์]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-up บนมือของน้าเชษฐ์ที่ค่อยๆ คลายลูกบิดสายซอออกเล็กน้อยก่อนจะลองบรรเลงเสียงซอที่หวานไพเราะ น้าเชษฐ์ยิ้มให้ขวัญแล้วช่วยเปลี่ยนสายไวโอลินให้เธออย่างตั้งใจ จนขวัญเริ่มลองสีไวโอลินอีกครั้งด้วยรอยยิ้มที่กลับคืนมา
-- บทพูด/เสียงพากย์: น้าเชษฐ์: "ดนตรีไม่ได้ต้องการความตึงเป๊ะจนใจเจ็บหรอกนะ... แค่ปรับให้พอดี รู้จักผ่อนให้สายได้หายใจ เสียงมันก็กลับมาหวานอบอุ่นได้เหมือนเดิมแล้ว"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Close-up shot of Nachaet, a 46-year-old Thai man with gray-templed hair and a navy blue apron, playing a soft soulful note on the Thai fiddle. Nong Kwan, an 18-year-old Thai girl in a butter cream cardigan and twin braids with olive green ribbons, holding her violin with a newly replaced string, softly playing a beautiful note. A single tear rolls down her smiling cheek, filled with relief and comfort.
+- มุมกล้อง/แอ็กชัน: Close-up บนโต๊ะทำงาน ถ้วยชาดินเผาที่ประกอบเสร็จสมบูรณ์ ปรากฏลวดลายเส้นสายทองคำที่ประสานรอยร้าวอย่างสง่างาม อาร์มยกถ้วยชาขึ้นมาดู น้ำตาหยดหนึ่งไหลลงอาบแก้มแต่เป็นน้ำตาแห่งการปลดปล่อย ลุงเก่งเอื้อมมือมาตบบ่าหลานเบาๆ ส่งผ่านความรักและความเชื่อมั่น
+- บทพูด/เสียงพากย์: ลุงเก่ง: "รอยร้าวไม่ได้ทำให้ถ้วยใบนี้ไร้ราคา แต่มันทำให้ถ้วยใบนี้มีเพียงชิ้นเดียวในโลก... ความล้มเหลวของอาร์มก็เหมือนกัน มันไม่ใช่จุดจบ แต่มันคือเส้นทองคำที่จะทำให้ผลงานชิ้นต่อไปของหลานมีจิตวิญญาณ"
+อาร์ม: (น้ำตาคลอ ยิ้มออกมาเป็นครั้งแรก) "ขอบคุณครับลุงเก่ง... ผมเข้าใจแล้ว"
+- Image/Video Prompt (EN): Close-up shot of an exquisite repaired ceramic bowl with luminous gold vein lines resting on the wooden table, being gently held by the hands of the 21-year-old Thai young man in a burgundy red knit sweater. Switching to a warm medium shot as the 57-year-old Thai uncle with smoke-grey hair and dark caramel brown apron places a supportive hand on his nephew's shoulder, smiling with paternal warmth. Uplifting and deeply healing atmosphere, vertical 9:16 aspect ratio.
 
 [ฉากที่ 5: บทสรุปอบอุ่น พร้อมสอดแทรกข้อคิดสอนใจในบทพูดอย่างเป็นธรรมชาติ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Wide Shot ที่ค่อยๆ ปรับเป็น Medium Shot ขวัญยืนอุ้มไวโอลินด้วยท่าทางผ่อนคลายและมั่นใจขึ้น น้าเชษฐ์ตบไหล่เธอเบาๆ ด้วยความเอ็นดู ทั้งสองยิ้มให้กันท่ามกลางบรรยากาศเรือนไม้ที่อบอุ่นด้วยแสงแดดละมุน
-- บทพูด/เสียงพากย์: น้องขวัญ: "ขอบคุณนะคะน้าเชษฐ์ หนูเข้าใจแล้วค่ะ... สายที่ขาดไปเปลี่ยนใหม่ได้ และใจที่ตึงเกินไป หนูจะเรียนรู้ที่จะผ่อนมันลงค่ะ"
-- Image/Video Prompt (EN): Vertical 9:16 aspect ratio. Wide to medium shot of the warm sunlit wooden workshop. Nong Kwan, an 18-year-old Thai girl with twin braids tied with olive green yarn ribbons, wearing a butter cream knit cardigan and light blue denim jeans, stands confidently holding her violin with a warm bright smile. Nachaet, a 46-year-old Thai man wearing a dusty mustard yellow linen shirt and dark navy apron, pats her shoulder encouragingly. Warm aesthetic Thai home environment.
+- มุมกล้อง/แอ็กชัน: Wide to Medium shot อาร์มและลุงเก่งนั่งเคียงข้างกัน จิบชาร้อนจากถ้วยเซรามิกที่มีรอยเชื่อมสีทอง แสงอาทิตย์ยามเย็นส่องประกายสีส้มอมชมพูอบอุ่นทั่วชานระเบียงไม้ อาร์มหยิบสมุดสเก็ตช์ภาพขึ้นมาเริ่มวาดแบบใหม่อีกครั้งด้วยสายตามุ่งมั่นและเปี่ยมสุข
+- บทพูด/เสียงพากย์: ลุงเก่ง: "ชีวิตคนเราไม่มีใครสมบูรณ์แบบหรอกไอ้หนู รอยแตกร้าวคือหลักฐานว่าเราได้สู้มาอย่างเต็มที่แล้ว"
+อาร์ม: "และผมจะใช้รอยร้าวพวกนี้ เป็นบทเรียนล้ำค่าสำหรับเริ่มต้นใหม่ครับ"
+- Image/Video Prompt (EN): Medium shot on a wooden porch of a traditional Thai wooden craft house during sunset. The 57-year-old Thai artisan uncle in indigo-grey plaid shirt and caramel apron, and the 21-year-old Thai nephew in dusty burgundy red sweater and vanilla cream trousers, drinking tea together from the gold-repaired ceramic cup. Nephew opens a sketchbook with a bright, hopeful smile under warm amber sunset rays. Heartwarming, peaceful, cinematic, vertical 9:16 aspect ratio.
 
 --------------------------------------------------
 3. ข้อคิดสอนใจ & แคปชัน
 --------------------------------------------------
-ข้อคิดสอนใจ: ชีวิตก็เหมือนสายดนตรี หากตึงเกินไปก็พร้อมจะขาด หากหย่อนเกินไปก็ไร้สำเนียง การเรียนรู้ที่จะ 'ผ่อน' คือหัวใจของความสมดุลที่ยั่งยืน
+ข้อคิดสอนใจ: ความล้มเหลวไม่ใช่จุดจบของชีวิต แต่คือรอยทองคำที่หล่อหลอมให้เรางดงามและเข้มแข็งกว่าเดิม
 
 แคปชัน:
-บางครั้งความล้มเหลวก็แค่เตือนให้เราลดความตึงในใจลงบ้าง... ปรับสายใหม่ แล้วค่อยเริ่มเล่นทำนองชีวิตอีกครั้ง 🎻✨ #ครอบครัวอบอุ่น #ทำนองของสายซอ #ซีรีส์ฮีลใจ #ข้อคิดเตือนใจ #ความสุขเรียบง่าย #พลังใจ
+อย่ากลัวที่จะแตกสลาย เพราะทุกรอยร้าวคือที่ที่แสงทองจะส่องเข้ามา ✨🍵 กอดใจทุกคนที่กำลังเหนื่อยล้านะครับ #ครอบครัวอบอุ่น #รอยเชื่อมของถ้วยชา #ซีรีส์ฮีลใจ #พลังบวก #ข้อคิดดีๆ #กำลังใจวัยรุ่น

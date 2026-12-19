@@ -1,54 +1,52 @@
-=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-19 ===
-ชื่อตอน: รอยกดที่อบอุ่น
+=== ซีรีส์สั้นฮีลใจ 'ครอบครัวอบอุ่น' ประจำวันที่ 2026-12-20 ===
+ชื่อตอน: ความอ่อนโยนของใบลาน
 
 --------------------------------------------------
 1. การออกแบบตัวละคร (Character Design - สำหรับคุมหน้าและชุดให้คงเดิม)
 --------------------------------------------------
-ตัวละครที่ 1: น้าสมคิด (น้าชายวัย 49 ปี ช่างแกะสลักตราประทับไม้โบราณผู้สงบและมองโลกด้วยความเข้าใจ)
-- บุคลิก: อ่อนโยน สุขุม พูดจาใจเย็น เปี่ยมด้วยความประณีตและเข้าใจธรรมชาติของมนุษย์
-- ลักษณะ/สีผม/ชุด: ชายไทยวัย 49 ปี รูปร่างสันทัด ผิวสีน้ำผึ้ง มีรอยยิ้มอบอุ่นและริ้วรอยยิ้มรอบดวงตา ผมสั้นตัดทรงสไลด์เรียบสีดำแซมเทาดอกเลา สวมเสื้อเชิ้ตแขนยาวผ้าฝ้ายสีน้ำเงินโคบอลต์หม่นพับแขนถึงข้อศอก สวมทับด้วยผ้ากันเปื้อนช่างครึ่งตัวผ้าลินินสีส้มอิฐเผาผูกเอว นุ่งกางเกงผ้าฝ้ายขายาวสีเบจทราย
-- Character Prompt (EN): A 49-year-old Thai male artisan, warm honey-brown skin, gentle eyes with smile lines, short neatly styled black hair with subtle grey temples. Wearing a dusty cobalt blue linen long-sleeve shirt with sleeves rolled to forearms, tied with a burnt brick-orange linen half-apron at the waist, and sand beige cotton trousers. Warm studio lighting, consistent character design, cinematic realistic style, vertical 9:16 aspect ratio.
+ตัวละครที่ 1: ลุงทวี (ลุงวัย 64 ปี ช่างสานปลาตะเพียนใบลานและงานหัตถกรรมพื้นบ้านผู้เปี่ยมด้วยความอ่อนโยนและเมตตา)
+- บุคลิก: ใจเย็น สุขุม อบอุ่น มีรอยยิ้มปลอบประโลม รับฟังเก่ง และเข้าใจธรรมชาติของการเติบโต
+- ลักษณะ/สีผม/ชุด: ชายสูงวัยชาวไทยอายุ 64 ปี รูปร่างโปร่งสมส่วน ผิวสีน้ำผึ้งอบอุ่น มีริ้วรอยยิ้มลึกรอบดวงตาที่เปี่ยมความกรุณา ผมสั้นสีขาวเงินแซมเทาหวีปัดข้างเรียบร้อย สวมเสื้อเชิ้ตแขนสั้นผ้าแชมเบรย์คอตตอนสีครามฟ้าอ่อน (light indigo-blue chambray short-sleeve shirt) ปลดกระดุมคอ สวมทับด้วยผ้ากันเปื้อนช่างผ้าลินินฟอกสีส้มแอปริคอตตุ่น (dusty apricot-orange washed linen utility apron) กางเกงขายาวผ้าลินินสีเทาชาร์โคลเข้มทรงหลวมสบาย
+- Character Prompt (EN): 64-year-old Thai elderly man, kind grandfatherly uncle, lean build, warm honey-tan skin with gentle smiling wrinkles around his compassionate eyes, short neat silver-white hair mixed with grey parted neatly to the side, wearing a light indigo-blue chambray short-sleeve shirt with open collar, layered with a dusty apricot-orange washed linen utility apron, paired with dark charcoal loose linen trousers, tranquil and wise aura, warm indoor studio lighting, consistent character sheet, vertical 9:16 aspect ratio
 
-ตัวละครที่ 2: ปัน (หลานชายวัย 20 ปี นักศึกษาสายงานออกแบบตัวอักษรที่กำลังหมดความมั่นใจจากการถูกวิจารณ์ว่าผลงานไม่สมบูรณ์แบบ)
-- บุคลิก: มุ่งมั่น ร้อนรน วิตกกังวลเรื่องความเพอร์เฟกต์ แต่จิตใจดีและเปิดรับความคิดเห็น
-- ลักษณะ/สีผม/ชุด: ชายหนุ่มไทยวัย 20 ปี รูปร่างสูงโปร่ง ผิวขาวเหลือง ใบหน้าเรียวแววตาสับสนและเหนื่อยล้า สวมแว่นตากรอบสี่เหลี่ยมสีดำทรงบาง ผมตรงสั้นสีน้ำตาลหม่นแอชแสกข้างมีหน้าม้าปัดบาง สวมเสื้อสเวตเตอร์ไหมพรมถักแขนยาวคอกลมทรงหลวมสีเขียวพิสตาชิโอหม่น สวมทับเสื้อยืดคอกลมสีขาวด้านใน กางเกงยีนส์ขายาวทรงกระบอกสีเทาอ่อน
-- Character Prompt (EN): A 20-year-old Thai male student, tall and slim, pale yellow skin, tired expressive eyes behind thin black rectangular glasses, short matte ash brown hair with side-parted bangs. Wearing a dusty pistachio green loose-fit knit sweater over a white t-shirt, and light grey denim trousers. Warm indoor lighting, consistent character design, cinematic realistic style, vertical 9:16 aspect ratio.
+ตัวละครที่ 2: น้ำมนต์ (หลานสาววัย 21 ปี นักศึกษาออกแบบแอนิเมชัน 3 มิติ ที่กำลังเผชิญภาวะกดดันจนกล้ามเนื้อมือเกร็งและหมดความมั่นใจในผลงาน)
+- บุคลิก: มุ่งมั่น ตั้งใจจริง แต่แบกรับความคาดหวังสูงจนตึงเครียด กลัวความผิดพลาด และลืมวิธีผ่อนคลาย
+- ลักษณะ/สีผม/ชุด: หญิงสาวชาวไทยอายุ 21 ปี รูปร่างโปร่งบาง ผิวขาวเหลือง ใบหน้าเรียว ดวงตากลมโตหม่นหมองแฝงความเหนื่อยล้า ผมยาวประบ่าดัดลอนศกปลายสีน้ำตาลกาแฟเข้ม (dark coffee-brown) ทัดหูทั้งสองข้าง สวมที่คาดผมผ้าสีเขียวซีโฟมพาสเทล (pastel seafoam-green fabric hairband) สวมเสื้อสเวตเตอร์ไหมพรมคอกลมทรงโอเวอร์ไซส์สีคอรัลหม่นอมชมพู (dusty rose-coral oversized knit sweater) เผยให้เห็นคอเสื้อยืดสีขาวครีมด้านใน กางเกงยีนส์เดนิมฟอกเข้มทรงขากว้าง (dark washed wide-leg denim jeans)
+- Character Prompt (EN): 21-year-old Thai young woman, university art student, slender build, fair yellowish skin, expressive almond eyes filled with fatigue and self-doubt, dark coffee-brown shoulder-length wavy bob hair tucked behind ears with a pastel seafoam-green fabric hairband, wearing an oversized soft knit sweater in dusty rose-coral color layered over an inner cream white t-shirt collar, paired with dark washed wide-leg denim jeans, gentle melancholic expression, natural soft lighting, consistent character sheet, vertical 9:16 aspect ratio
 
 --------------------------------------------------
 2. บทละครและคำสั่งสร้างภาพ/วิดีโอ (5 ฉาก ขนาด 9:16)
 --------------------------------------------------
 [ฉากที่ 1: เปิดเรื่อง/ปูบรรยากาศ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium shot บรรยากาศภายในเวิร์กช็อปไม้แสนอบอุ่น แสงแดดสีทองยามบ่ายส่องผ่านหน้าต่างไม้ น้าสมคิดบรรจงใช้สิ่วเล็กแกะสลักตราประทับไม้ ขณะที่ปันนั่งเงียบอยู่โต๊ะข้างๆ จ้องมองแผ่นกระดาษร่างตัวอักษรที่มีรอยยางลบและรอยหมึกตรวจสีแดงเต็มไปหมดด้วยสีหน้าสิ้นหวัง
-- บทพูด/เสียงพากย์: ปัน: "น้าครับ... ทำไมงานแกะไม้ของน้าถึงดูละเมียดและมั่นคงขนาดนี้ แต่ลายมือตัวอักษรของผมกลับโดนอาจารย์บอกว่าเบี้ยวและไร้ความสมบูรณ์แบบ..."
-- Image/Video Prompt (EN): Medium shot in a cozy Thai wooden workshop filled with woodblock stamps, traditional paper, and soft golden afternoon light through wooden windows. Na Somkid, a 49-year-old Thai male artisan with warm honey-brown skin, gentle eyes, short black hair with grey temples, wearing a dusty cobalt blue linen shirt with rolled sleeves, burnt brick-orange half-apron, and sand beige trousers, carefully carves a wooden stamp with a chisel. Beside him, Pun, a 20-year-old Thai male student with pale yellow skin, thin black rectangular glasses, short matte ash brown hair, wearing a dusty pistachio green sweater over a white t-shirt and light grey denim trousers, sits dejectedly staring at his scribbled typography sketches filled with red marks. Warm healing mood, cinematic realistic, vertical 9:16 aspect ratio.
+- มุมกล้อง/แอ็กชัน: Medium shot บริเวณชานเรือนไม้ริมสวนผลไม้อันร่มรื่น มีโมบายปลาตะเพียนใบลานแขวนแกว่งไกวตามสายลมอ่อน ลุงทวีกำลังนั่งขัดสมาธิบนเสื่อกก นำใบลานแห้งลงแช่ในอ่างน้ำดินเผาอย่างใจเย็น ขณะที่น้ำมนต์นั่งกอดเข่าอยู่ข้างเสา แววตาเหม่อลอย แขนข้างขวาแนบชิดลำตัวด้วยความเมื่อยล้าและหมดพลัง
+- บทพูด/เสียงพากย์: ลุงทวี: "ลมบ่ายพัดเย็นดีนะน้ำมนต์... นั่งหน้ามุ่ยแบบนั้น แดดอุ่นๆ จะพลอยเหงาไปด้วยนะลูก"
+- Image/Video Prompt (EN): Cinematic vertical 9:16 shot on a traditional Thai wooden open-air porch surrounded by lush green fruit trees and swaying colorful woven palm-leaf fish mobiles. In the center, a 64-year-old Thai man with silver-white neat hair, wearing a light indigo-blue chambray short-sleeve shirt and dusty apricot-orange linen apron, calmly soaks long palm leaves into an earthen water bowl. Nearby, a 21-year-old Thai woman with dark coffee-brown wavy bob hair wearing a pastel seafoam-green hairband, dressed in a dusty rose-coral oversized knit sweater and dark washed wide-leg jeans, sits hugging her knees despondently against a wooden pillar. Warm afternoon sunlight, photorealistic vertical 9:16 aspect ratio.
 
 [ฉากที่ 2: ปมเล็กๆ หรือความรู้สึกในใจ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-up สลับระหว่างมือของปันที่สั่นเทาขณะขยำกระดาษร่างงานถอดใจ กับใบหน้าของน้าสมคิดที่หยุดวางสิ่วลง แล้วหันมามองหลานชายด้วยแววตาเปี่ยมด้วยความเมตตาและเข้าใจ
-- บทพูด/เสียงพากย์: ปัน: "ผมแก้กี่รอบ มันก็ยังมีรอยหมึกเปรอะ เส้นไม่เท่ากัน... ผมคงไม่เหมาะกับสายงานนี้แล้วจริงๆ ครับ"
-น้าสมคิด: "ปันรู้ไหม... ตัวหนังสือที่กดจากแม่พิมพ์ไม้ ไม่มีแผ่นไหนหรอกนะที่จะออกมาเรียบเนียนเหมือนกันร้อยเปอร์เซ็นต์"
-- Image/Video Prompt (EN): Close-up shot of Pun, a 20-year-old Thai male student with pale yellow skin, wearing thin black rectangular glasses and a dusty pistachio green sweater, with teary frustrated eyes crumpling a paper draft. Na Somkid, a 49-year-old Thai male artisan wearing a dusty cobalt blue linen shirt and burnt brick-orange half-apron, pauses his wooden carving tool and looks at Pun with warm understanding eyes. Soft cozy shop background, warm illumination, cinematic realistic, vertical 9:16 aspect ratio.
+- มุมกล้อง/แอ็กชัน: Close-up สลับระหว่างใบหน้าที่เคร่งเครียดของน้ำมนต์กับมือที่สั่นเทาเล็กน้อย น้ำมนต์หยิบแท็บเล็ตวาดภาพที่วางข้างตัวขึ้นมาดู ลำคอแห้งผากก่อนจะถอนหายใจยาว แล้ววางแท็บเล็ตคว่ำหน้าลงด้วยความผิดหวัง
+- บทพูด/เสียงพากย์: น้ำมนต์: "หนูพยายามปั้นโมเดลให้ออกมาสมบูรณ์แบบที่สุด... แต่กรรมการบอกว่างานหนูมันแข็งทื่อ ไร้ชีวิตชีวา... ยิ่งหนูฝืนเกร็งมือทำเท่าไหร่ มันก็ยิ่งพังค่ะลุงทวี"
+- Image/Video Prompt (EN): Close-up vertical 9:16 shot focusing on the emotional tension. A 21-year-old Thai woman with dark coffee-brown wavy bob and pastel seafoam-green hairband, wearing her dusty rose-coral knit sweater, holds her graphic tablet with trembling, stiff fingers before placing it face down in sorrow. Tears glisten in her almond eyes. Next to her, the 64-year-old Thai man in his light indigo chambray shirt and dusty apricot-orange apron looks at her with deep empathy and fatherly warmth. Soft golden rim light, vertical 9:16 aspect ratio.
 
 [ฉากที่ 3: จุดเปลี่ยน/การกระทำหรือคำพูดที่แสดงความห่วงใย]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium-close shot น้าสมคิดหยิบตราประทับไม้โบราณที่เพิ่งแกะเสร็จและตลับหมึกสีแดงชาดส่งให้ปัน แล้ววางมือลงบนไหล่ของหลานชายเบาๆ นำทางมือปันให้ลองกดตราประทับลงบนกระดาษสาเนื้อหยาบ
-- บทพูด/เสียงพากย์: น้าสมคิด: "ลองกดมันลงไปสิ... ไม่ต้องเกร็งนะปัน ใช้แรงมือเท่าที่เรารู้สึกพอดี ไม่ต้องพยายามเค้นให้มันสมบูรณ์แบบเกินไป"
-- Image/Video Prompt (EN): Medium-close shot of Na Somkid, a 49-year-old Thai male artisan with short black hair and grey temples, wearing a dusty cobalt blue shirt and burnt brick-orange apron, placing a warm gentle hand on the shoulder of Pun, a 20-year-old Thai male student in a dusty pistachio green sweater and thin black glasses. Na Somkid guides Pun's hand to press a wooden carved stamp onto a sheet of rough handmade mulberry paper using red ink. Warm golden interior light, cinematic realistic, vertical 9:16 aspect ratio.
+- มุมกล้อง/แอ็กชัน: Medium close-up ลุงทวีหยิบเส้นใบลานแห้งกรอบเส้นหนึ่งขึ้นมา แล้วลองหักให้ดูจนเสียงดัง 'เป๊าะ' จากนั้นจึงหยิบใบลานอีกเส้นที่แช่น้ำจนชุ่มชื้นส่งให้น้ำมนต์ สัมผัสที่เย็นฉ่ำและนุ่มนวลทำให้มือที่เกร็งแน่นของเด็กสาวเริ่มผ่อนคลายลง
+- บทพูด/เสียงพากย์: ลุงทวี: "ใบลานถ้าแห้งผาก ฝืนดัดยังไงก็มีแต่หักคามือ... แต่ถ้าเราให้น้ำ ให้เวลา ให้มันซึมซับความเย็น มันจะอ่อนนุ่ม พับงอได้เป็นร้อยทรงโดยไม่แตกสักนิด ใจคนเราก็เหมือนกันนะ"
+- Image/Video Prompt (EN): Medium close-up vertical 9:16 angle. The 64-year-old Thai artisan man with silver-white hair, wearing his light indigo chambray shirt and dusty apricot-orange apron, gently places a moist, flexible, soaked palm-leaf strip into the hands of the 21-year-old Thai young woman wearing the dusty rose-coral knit sweater and seafoam-green hairband. A broken dry leaf lies beside them. The water glistening on the green palm leaf reflects golden light, vertical 9:16 aspect ratio.
 
 [ฉากที่ 4: จุดพีคฮีลใจ/คลี่คลายอารมณ์]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Close-up บนแผ่นกระดาษสาเมื่อปันยกตราประทับขึ้น เผยให้เห็นรอยพิมพ์ตัวอักษรสีแดงที่มีลายเนื้อไม้และรอยหมึกจางเข้มไม่เท่ากัน แต่กลับดูมีมิติและงดงามอย่างประหลาด ปันมองรอยประทับนั้นด้วยแววตาที่เป็นประกายและผ่อนคลายลง
-- บทพูด/เสียงพากย์: ปัน: "ขอบมันไม่เรียบตรงเลยครับน้า... แต่ทำไมพอมองรวมๆ แล้ว มันดูมีเสน่ห์และมีชีวิตมากกว่าฟอนต์เป๊ะๆ ในคอมพิวเตอร์อีกครับ"
-น้าสมคิด: "เพราะรอยจางและน้ำหนักที่ไม่เท่ากันนั่นแหละ... มันคือรอยเท้าของ 'ความเป็นมนุษย์'"
-- Image/Video Prompt (EN): Extreme close-up shot of a red ink stamped seal on textured cream mulberry paper, showing natural wood grain patterns and organic imperfections. Pun, a 20-year-old Thai male student with thin black glasses and matte ash brown hair, wearing a dusty pistachio green sweater, gazes at the print in awe with soft relief in his eyes. Warm sunlight casting gentle wooden window shadows, cinematic realistic, vertical 9:16 aspect ratio.
+- มุมกล้อง/แอ็กชัน: Over-the-shoulder shot จากด้านหลังของน้ำมนต์ ลุงทวีค่อยๆ ช่วยจับประคองปลายนิ้วของเธอ สอดสานเส้นใบลานทีละเปลาะอย่างช้าๆ จังหวะการสานที่ไร้แรงกดดันทำให้ลมหายใจของน้ำมนต์กลับมาสม่ำเสมอ ใบปลาตะเพียนค่อยๆ เป็นรูปเป็นร่าง น้ำตาแห่งความโล่งใจหยดลงบนหลังมือ
+- บทพูด/เสียงพากย์: น้ำมนต์: "มัน... ไม่หักเลยค่ะลุงทวี นุ่มมือมากเลย... หนูไม่เคยรู้เลยว่า แค่หยุดเกร็ง ทุกอย่างจะง่ายขึ้นขนาดนี้"
+ลุงทวี: "เพราะความงดงามไม่ได้เกิดจากแรงบีบคั้นหรอกลูก มันเกิดจากความนุ่มนวลในใจเราต่างหาก"
+- Image/Video Prompt (EN): Heartwarming over-the-shoulder vertical 9:16 shot. The kind 64-year-old Thai man in his light indigo chambray shirt and apricot linen apron gently guides the hands of the 21-year-old Thai woman in the dusty rose-coral sweater and seafoam hairband, folding a soft soaked palm leaf into a traditional Thai woven carp fish. A tear of relief rolls down her cheek as a genuine, serene smile touches her lips. Warm cinematic glow, intimate atmosphere, vertical 9:16 aspect ratio.
 
 [ฉากที่ 5: บทสรุปอบอุ่น พร้อมสอดแทรกข้อคิดสอนใจในบทพูดอย่างเป็นธรรมชาติ]
-- มุมกล้อง/แอ็กชัน: มุมกล้อง Medium-wide vertical shot ทั้งสองคนนั่งแกะสลักไม้และเขียนตัวอักษรร่วมกันที่โต๊ะไม้ ปันยิ้มอย่างมีความสุขและเริ่มลงมือขีดเขียนเส้นสายใหม่ด้วยความมั่นใจ แสงแดดอบอุ่นโอบล้อมทั้งคู่
-- บทพูด/เสียงพากย์: น้าสมคิด: "ชีวิตคนเราก็เหมือนตราประทับไม้... ความเก่งไม่ได้วัดกันที่ไร้รอยตำหนิ แต่วัดกันที่เรากล้าประทับรอยที่เป็นเอกลักษณ์ของตัวเองลงไปบนแผ่นกระดาษแห่งชีวิตต่างหาก"
-ปัน: "ขอบคุณครับน้าสมคิด... ผมเข้าใจแล้วครับ"
-- Image/Video Prompt (EN): Medium-wide vertical shot in a warm wooden Thai workshop. Na Somkid, a 49-year-old Thai male artisan in a dusty cobalt blue shirt and burnt brick-orange apron, smiles warmly while watching Pun, a 20-year-old Thai male student in a dusty pistachio green sweater, happily sketching and carving letters with confidence. Golden afternoon sunlight filling the room with a peaceful atmosphere, cinematic realistic, vertical 9:16 aspect ratio.
+- มุมกล้อง/แอ็กชัน: Wide to Medium shot แสงแดดยามเย็นทอประกายสีส้มอบอุ่น ลุงทวียื่นเชือกผูกปลาตะเพียนตัวที่น้ำมนต์สานเสร็จ แขวนคู่กับโมบายตัวอื่นๆ บนระเบียง ปลากระดาษใบลานขยับครีบพลิ้วไหวในสายลมราวกับกำลังว่ายน้ำ น้ำมนต์มองดูด้วยรอยยิ้มสดใส แววตากลับมามีชีวิตชีวาอีกครั้ง
+- บทพูด/เสียงพากย์: ลุงทวี: "เมื่อไหร่ที่รู้สึกว่าชีวิตแข็งกระด้างจนเกือบหัก... แค่พักให้น้ำใจตัวเองสักหน่อย เมื่อเรายอมอ่อนโยนกับตัวเอง โลกทั้งใบจะพลิ้วไหวไปกับเรานะลูก"
+- Image/Video Prompt (EN): Wide vertical 9:16 shot capturing golden sunset hour on the rustic Thai porch. The 64-year-old Thai craftsman in his light indigo chambray shirt and dusty apricot-orange linen apron stands smiling beside the 21-year-old Thai granddaughter in her dusty rose-coral oversized sweater and pastel seafoam hairband. Together they look up at the newly woven palm-leaf fish mobile fluttering gracefully in the evening breeze alongside hanging wind chimes, casting soft fish-shaped shadows. Atmospheric, deeply healing, photorealistic vertical 9:16 aspect ratio.
 
 --------------------------------------------------
 3. ข้อคิดสอนใจ & แคปชัน
 --------------------------------------------------
-ข้อคิดสอนใจ: ชีวิตไม่ได้ต้องการความสมบูรณ์แบบที่เนียนเรียบไร้รอยตำหนิ... แต่คือความงามของรอยกดจากหัวใจที่กล้าเป็นตัวของตัวเอง
+ข้อคิดสอนใจ: สิ่งใดที่ตึงเกินไปย่อมเปราะหักง่ายดาย... จงเรียนรู้ที่จะอ่อนโยนกับใจตัวเอง เพื่อให้ชีวิตพลิ้วไหวได้ในทุกคลื่นลม
 
 แคปชัน:
-บางครั้ง รอยเบี้ยวเล็กๆ ในชีวิต ก็คือจุดที่ทำให้เรางดงามและมีเสน่ห์ที่สุด... สู้ต่อไปนะทุกคน 🪵❤️ #ครอบครัวอบอุ่น #ข้อคิดดีๆ #ซีรีส์สั้น #ฮีลใจ #กำลังใจ #รอยกดที่อบอุ่น
+เมื่อไหร่ที่ชีวิตเริ่มตึงจนเกือบหัก... ลองหยุดพักแล้วเติมความอ่อนโยนให้หัวใจ 🌿🐟 ปล่อยให้ตัวเองได้นุ่มนวลลง แล้วทุกอย่างจะค่อยๆ พลิ้วไหวไปตามจังหวะที่งดงาม #ครอบครัวอบอุ่น #ความอ่อนโยนของใบลาน #ซีรีส์ฮีลใจ #พลังใจ #ข้อคิดดีๆ #พักผ่อนใจ
